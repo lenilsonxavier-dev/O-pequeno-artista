@@ -1,0 +1,8 @@
+{
+  "name": "Quirinins Audio Catalog",
+  "description": "Structured metadata mapping, curriculum catalog, and integration guide for the 132 Pincel audio tracks in the PQAQuirino arts education platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

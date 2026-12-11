@@ -1,0 +1,4178 @@
+{
+  "project": "PQAQuirino (Quirinins)",
+  "repository": "https://github.com/lenilsonxavier-dev/PQAQuirino",
+  "liveUrl": "https://quirino.vercel.app/",
+  "generatedAt": "2026-12-11",
+  "totalTracks": 132,
+  "summary": {
+    "byCategory": [
+      {
+        "category": "artista",
+        "label": "Artistas",
+        "count": 47
+      },
+      {
+        "category": "conceito",
+        "label": "Conceitos Fundamentais",
+        "count": 30
+      },
+      {
+        "category": "cultura",
+        "label": "Cultura & Matriz",
+        "count": 4
+      },
+      {
+        "category": "danca",
+        "label": "Danças",
+        "count": 14
+      },
+      {
+        "category": "genero",
+        "label": "Gêneros Musicais",
+        "count": 18
+      },
+      {
+        "category": "historia",
+        "label": "História da Arte",
+        "count": 8
+      },
+      {
+        "category": "padrao",
+        "label": "Sistema / Mascote",
+        "count": 1
+      },
+      {
+        "category": "teatro",
+        "label": "Formas de Teatro",
+        "count": 7
+      },
+      {
+        "category": "tecnica",
+        "label": "Técnicas Artísticas",
+        "count": 3
+      }
+    ],
+    "bySubject": [
+      {
+        "subject": "Artes Visuais",
+        "count": 53
+      },
+      {
+        "subject": "Música",
+        "count": 35
+      },
+      {
+        "subject": "História da Arte",
+        "count": 11
+      },
+      {
+        "subject": "Dança",
+        "count": 18
+      },
+      {
+        "subject": "Teatro",
+        "count": 10
+      },
+      {
+        "subject": "Cultura e Identidade",
+        "count": 4
+      },
+      {
+        "subject": "Sistema",
+        "count": 1
+      }
+    ],
+    "directBindingsCount": 82,
+    "expansionCount": 50
+  },
+  "tracks": [
+    {
+      "id": "artista_almeida_junior_01",
+      "slug": "almeida_junior_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Almeida Júnior",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Arte Brasileira",
+        "Realismo & Caipira",
+        "Pintura Acadêmica"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "Gallery",
+        "HistorySection"
+      ],
+      "routes": [
+        "/gallery",
+        "/history"
+      ],
+      "dataIds": {},
+      "integrationNote": "Adicionar como nova obra/artista brasileiro na Galeria (categoria 'obras') ou na linha do tempo de História da Arte Brasileira.",
+      "originalFilename": "pincel_artista_almeida_junior_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_almeida_junior_01.mp3_7f4d280f.mp3",
+      "durationSeconds": 11,
+      "fileSizeBytes": 257715,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_bia_bedran_01",
+      "slug": "bia_bedran_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Bia Bedran",
+      "subject": "Música",
+      "themes": [
+        "Música Infantil Brasileira",
+        "Contação de Histórias",
+        "Cultura Escolar"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "OurClasses",
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/classes",
+        "/artwork/origens-musica"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica",
+        "lessonId": "l-danca"
+      },
+      "integrationNote": "Tocar como referência sonora de música infantil brasileira em 'Sons da Natureza' e na aula 'Dança e Nossos Ritmos'.",
+      "originalFilename": "pincel_artista_bia_bedran_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_bia_bedran_01.mp3_1e4ad880.mp3",
+      "durationSeconds": 10,
+      "fileSizeBytes": 230130,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_bispo_rosario_01",
+      "slug": "bispo_rosario_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Arthur Bispo do Rosário",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Arte Contemporânea Brasileira",
+        "Objetos & Bordado",
+        "Reciclagem Criativa"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "Gallery",
+        "UniversalArtQuiz"
+      ],
+      "routes": [
+        "/gallery",
+        "/quizzes"
+      ],
+      "dataIds": {},
+      "integrationNote": "Integrar junto a obras de arte brasileira contemporânea (como Vik Muniz) na Galeria e no Quiz de Arte Universal.",
+      "originalFilename": "pincel_artista_bispo_rosario_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_bispo_rosario_01.mp3_c47d57e5.mp3",
+      "durationSeconds": 15,
+      "fileSizeBytes": 355518,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_britto_01",
+      "slug": "britto_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Romero Britto",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Pop Art Brasileira",
+        "Cores Vibrantes",
+        "Arte Contemporânea"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "UniversalArtQuiz",
+        "Gallery"
+      ],
+      "routes": [
+        "/quizzes",
+        "/gallery"
+      ],
+      "dataIds": {
+        "universalQuizId": "romero-britto"
+      },
+      "integrationNote": "Reproduzir no card de feedback da questão 'romero-britto' em UniversalArtQuiz.tsx e ao abrir perfil do artista na Galeria.",
+      "originalFilename": "pincel_artista_britto_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_britto_01.mp3_ad97236e.mp3",
+      "durationSeconds": 16,
+      "fileSizeBytes": 388746,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_caravaggio_01",
+      "slug": "caravaggio_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Caravaggio",
+      "subject": "História da Arte",
+      "themes": [
+        "Barroco",
+        "Luz e Sombra (Chiaroscuro)",
+        "Arte Europeia"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "HistorySection",
+        "Gallery"
+      ],
+      "routes": [
+        "/history",
+        "/gallery"
+      ],
+      "dataIds": {},
+      "integrationNote": "Vincular ao card do período Barroco em HistorySection.tsx para explicar o uso dramático de luz e sombra.",
+      "originalFilename": "pincel_artista_caravaggio_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_caravaggio_01.mp3_24933c22.mp3",
+      "durationSeconds": 12,
+      "fileSizeBytes": 285928,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_carybe_01",
+      "slug": "carybe_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Carybé",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Modernismo Brasileiro",
+        "Cultura Baiana",
+        "Ilustração & Murais"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "Gallery",
+        "HistorySection"
+      ],
+      "routes": [
+        "/gallery",
+        "/history"
+      ],
+      "dataIds": {
+        "historyStoryId": "h-brazilian-moderns"
+      },
+      "integrationNote": "Adicionar à seção 'Nosso Brasil Multicultural' em HistorySection.tsx ou como nova carta na Galeria de Tradições Brasileiras.",
+      "originalFilename": "pincel_artista_carybe_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_carybe_01.mp3_cb960f1d.mp3",
+      "durationSeconds": 12,
+      "fileSizeBytes": 287809,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_dali_01",
+      "slug": "dali_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Salvador Dalí",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Surrealismo",
+        "Sonhos e Imaginação",
+        "Arte Moderna"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "UniversalArtQuiz",
+        "Gallery"
+      ],
+      "routes": [
+        "/quizzes",
+        "/gallery"
+      ],
+      "dataIds": {
+        "universalQuizId": "dali-relogios"
+      },
+      "integrationNote": "Tocar na pergunta 'dali-relogios' do UniversalArtQuiz.tsx ('A Persistência da Memória') com botão 'Ouvir explicação do Pincel'.",
+      "originalFilename": "pincel_artista_dali_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_dali_01.mp3_ddaa1ce2.mp3",
+      "durationSeconds": 12,
+      "fileSizeBytes": 287182,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_degas_01",
+      "slug": "degas_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Edgar Degas",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Impressionismo",
+        "Dança e Balé na Pintura",
+        "Movimento"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "Gallery",
+        "DanceTheatre",
+        "OurClasses"
+      ],
+      "routes": [
+        "/gallery",
+        "/dancetheatre",
+        "/classes"
+      ],
+      "dataIds": {
+        "artworkId": "danca-elementos",
+        "lessonId": "l-danca"
+      },
+      "integrationNote": "Conectar à aula de Dança ('O Corpo em Movimento') e parear com pincel_danca_bale_01 para mostrar dança na pintura.",
+      "originalFilename": "pincel_artista_degas_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_degas_01.mp3_cb56e864.mp3",
+      "durationSeconds": 13,
+      "fileSizeBytes": 307871,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_di_cavalcanti_01",
+      "slug": "di_cavalcanti_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Di Cavalcanti",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Modernismo Brasileiro",
+        "Semana de 22",
+        "Cultura Popular"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "HistorySection",
+        "Gallery"
+      ],
+      "routes": [
+        "/history",
+        "/gallery"
+      ],
+      "dataIds": {
+        "historyStoryId": "h-brazilian-moderns"
+      },
+      "integrationNote": "Associar à história 'Nosso Brasil Multicultural' ao lado de Tarsila do Amaral e Cândido Portinari.",
+      "originalFilename": "pincel_artista_di_cavalcanti_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_di_cavalcanti_01.mp3_4d4ee958.mp3",
+      "durationSeconds": 9,
+      "fileSizeBytes": 214457,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_disney_01",
+      "slug": "disney_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Walt Disney",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Animação e Desenho",
+        "Narrativa Visual",
+        "Cinema Infantil"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "Gallery",
+        "OurClasses"
+      ],
+      "routes": [
+        "/gallery",
+        "/classes"
+      ],
+      "dataIds": {
+        "artworkId": "teatro-elementos"
+      },
+      "integrationNote": "Usar em atividades de Desenho, Narrativa e 'Jogo do Faz de Conta' como ponte entre desenho e contação de histórias.",
+      "originalFilename": "pincel_artista_disney_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_disney_01.mp3_dd404e4e.mp3",
+      "durationSeconds": 10,
+      "fileSizeBytes": 232011,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_djanira_01",
+      "slug": "djanira_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Djanira da Motta e Silva",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Arte Naïf & Moderna",
+        "Tradições Brasileiras",
+        "Mulheres na Arte"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "HistorySection",
+        "Gallery"
+      ],
+      "routes": [
+        "/history",
+        "/gallery"
+      ],
+      "dataIds": {
+        "historyStoryId": "h-women-power"
+      },
+      "integrationNote": "Integrar em 'Mulheres Fantásticas na Arte' (HistorySection.tsx) e nas festas populares brasileiras.",
+      "originalFilename": "pincel_artista_djanira_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_djanira_01.mp3_e8b42023.mp3",
+      "durationSeconds": 14,
+      "fileSizeBytes": 330440,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_frida_kahlo_01",
+      "slug": "frida_kahlo_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Frida Kahlo",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Autorretrato",
+        "Arte Latino-Americana",
+        "Emoções e Natureza"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "MissionsList",
+        "HistorySection",
+        "UniversalArtQuiz"
+      ],
+      "routes": [
+        "/artwork/frida-kahlo",
+        "/missions",
+        "/history",
+        "/quizzes"
+      ],
+      "dataIds": {
+        "artworkId": "frida-kahlo",
+        "missionId": "m-frida-flores",
+        "historyStoryId": "h-modern-europe",
+        "universalQuizId": "frida-duas-fridas"
+      },
+      "integrationNote": "Áudio principal de narração ao abrir /artwork/frida-kahlo ('Natureza e Flores na Cabeça') e no feedback do quiz 'frida-duas-fridas'.",
+      "originalFilename": "pincel_artista_frida_kahlo_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_frida_kahlo_01.mp3_910a77cd.mp3",
+      "durationSeconds": 13,
+      "fileSizeBytes": 318529,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_georgina_01",
+      "slug": "georgina_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Georgina de Albuquerque",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Impressionismo Brasileiro",
+        "Mulheres na Arte",
+        "Luz e Cor"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "HistorySection",
+        "Gallery"
+      ],
+      "routes": [
+        "/history",
+        "/gallery"
+      ],
+      "dataIds": {
+        "historyStoryId": "h-women-power"
+      },
+      "integrationNote": "Destacar em módulo de Mulheres na Arte Brasileira e estudo de cores/luz.",
+      "originalFilename": "pincel_artista_georgina_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_georgina_01.mp3_c11bf2ec.mp3",
+      "durationSeconds": 10,
+      "fileSizeBytes": 230757,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_heitor_prazeres_01",
+      "slug": "heitor_prazeres_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Heitor dos Prazeres",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Samba & Pintura",
+        "Cultura Afro-Brasileira",
+        "Arte Naïf"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "DanceTheatre",
+        "Gallery"
+      ],
+      "routes": [
+        "/dancetheatre",
+        "/gallery"
+      ],
+      "dataIds": {},
+      "integrationNote": "Parear com Samba / Samba de Roda em DanceTheatre.tsx para conectar música, dança e pintura afro-brasileira.",
+      "originalFilename": "pincel_artista_heitor_prazeres_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_heitor_prazeres_01.mp3_b6510706.mp3",
+      "durationSeconds": 13,
+      "fileSizeBytes": 307871,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_helio_ziskind_01",
+      "slug": "helio_ziskind_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Hélio Ziskind",
+      "subject": "Música",
+      "themes": [
+        "Música Infantil Brasileira",
+        "Trilha Sonora Educativa",
+        "Ritmo e Melodia"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "OurClasses",
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/classes",
+        "/artwork/origens-musica"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica",
+        "lessonId": "l-danca"
+      },
+      "integrationNote": "Exemplificar composição musical para crianças na seção 'Sons da Natureza' e aula 'Dança e Nossos Ritmos'.",
+      "originalFilename": "pincel_artista_helio_ziskind_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_helio_ziskind_01.mp3_bc1d30e3.mp3",
+      "durationSeconds": 8,
+      "fileSizeBytes": 184364,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_ivan_cruz_01",
+      "slug": "ivan_cruz_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Ivan Cruz",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Brincadeiras de Infância",
+        "Cores Vibrantes",
+        "Arte Brasileira"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "Gallery"
+      ],
+      "routes": [
+        "/artwork/candido-portinari",
+        "/gallery"
+      ],
+      "dataIds": {
+        "artworkId": "candido-portinari"
+      },
+      "integrationNote": "Complementar o tema de brincadeiras infantis ('Meninos Soltando Pipa' de Portinari) e adicionar carta própria na Galeria.",
+      "originalFilename": "pincel_artista_ivan_cruz_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_ivan_cruz_01.mp3_8cb0ff55.mp3",
+      "durationSeconds": 10,
+      "fileSizeBytes": 245177,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_kandinsky_01",
+      "slug": "kandinsky_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Wassily Kandinsky",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Arte Abstrata",
+        "Ponto, Linha e Cor",
+        "Sinestesia Música e Pintura"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "ColorLabGame"
+      ],
+      "routes": [
+        "/artwork/artes-visuais-elementos",
+        "/quizzes"
+      ],
+      "dataIds": {
+        "artworkId": "artes-visuais-elementos",
+        "missionId": "m-cores-linhas"
+      },
+      "integrationNote": "Excelente para a missão 'Pincelando Sentimentos' (m-cores-linhas) e para conectar música com pintura abstrata em 'Cores e Linhas'.",
+      "originalFilename": "pincel_artista_kandinsky_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_kandinsky_01.mp3_115b6f2d.mp3",
+      "durationSeconds": 13,
+      "fileSizeBytes": 323544,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_klee_01",
+      "slug": "klee_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Paul Klee",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Linha e Imaginação",
+        "Arte Moderna",
+        "Desenho Lúdico"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/artwork/artes-visuais-elementos"
+      ],
+      "dataIds": {
+        "artworkId": "artes-visuais-elementos",
+        "missionId": "m-cores-linhas"
+      },
+      "integrationNote": "Integrar em 'Cores e Linhas' para ilustrar a famosa ideia de que 'uma linha é um ponto que saiu para passear'.",
+      "originalFilename": "pincel_artista_klee_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_klee_01.mp3_5dd0c8aa.mp3",
+      "durationSeconds": 13,
+      "fileSizeBytes": 305363,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_leonardo_01",
+      "slug": "leonardo_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Leonardo da Vinci",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Renascimento",
+        "Mona Lisa",
+        "Arte e Ciência"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "MissionsList",
+        "HistorySection",
+        "UniversalArtQuiz"
+      ],
+      "routes": [
+        "/artwork/leonardo-da-vinci",
+        "/missions",
+        "/history",
+        "/quizzes"
+      ],
+      "dataIds": {
+        "artworkId": "leonardo-da-vinci",
+        "missionId": "m-da-vinci",
+        "historyStoryId": "h-renaissance",
+        "universalQuizId": "da-vinci-mona-lisa"
+      },
+      "integrationNote": "Tocar ao abrir /artwork/leonardo-da-vinci ('O Sorriso Curioso'), na história 'Os Super Clássicos de Itália' e no quiz 'da-vinci-mona-lisa'.",
+      "originalFilename": "pincel_artista_leonardo_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_leonardo_01.mp3_5ce71ccb.mp3",
+      "durationSeconds": 13,
+      "fileSizeBytes": 300347,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_magritte_01",
+      "slug": "magritte_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "René Magritte",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Surrealismo",
+        "Ilusão e Poesia Visual",
+        "Arte Moderna"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "Gallery",
+        "UniversalArtQuiz"
+      ],
+      "routes": [
+        "/gallery",
+        "/quizzes"
+      ],
+      "dataIds": {},
+      "integrationNote": "Adicionar ao acervo de Surrealismo junto a Salvador Dalí na Galeria e no UniversalArtQuiz.",
+      "originalFilename": "pincel_artista_magritte_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_magritte_01.mp3_4361892c.mp3",
+      "durationSeconds": 13,
+      "fileSizeBytes": 316648,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_malfatti_01",
+      "slug": "malfatti_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Anita Malfatti",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Modernismo Brasileiro",
+        "Expressionismo",
+        "Mulheres na Arte"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "HistorySection",
+        "Gallery"
+      ],
+      "routes": [
+        "/history",
+        "/gallery"
+      ],
+      "dataIds": {
+        "historyStoryId": "h-brazilian-moderns"
+      },
+      "integrationNote": "Integrar à história 'Nosso Brasil Multicultural' e à trilha de Modernismo Brasileiro ao lado de Tarsila.",
+      "originalFilename": "pincel_artista_malfatti_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_malfatti_01.mp3_fc09bf7f.mp3",
+      "durationSeconds": 13,
+      "fileSizeBytes": 300974,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_matisse_01",
+      "slug": "matisse_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Henri Matisse",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Fauvismo",
+        "Recorte e Colagem",
+        "Cores Puras"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ColorLabGame",
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/quizzes",
+        "/artwork/artes-visuais-elementos"
+      ],
+      "dataIds": {
+        "artworkId": "artes-visuais-elementos"
+      },
+      "integrationNote": "Parear com pincel_tecnica_colagem_01 e usar no ColorLabGame.tsx para falar sobre cores puras e recortes.",
+      "originalFilename": "pincel_artista_matisse_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_matisse_01.mp3_4ef79205.mp3",
+      "durationSeconds": 12,
+      "fileSizeBytes": 282793,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_michelangelo_01",
+      "slug": "michelangelo_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Michelangelo Buonarroti",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Renascimento",
+        "Escultura e Afresco",
+        "Capela Sistina"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "MissionsList",
+        "HistorySection"
+      ],
+      "routes": [
+        "/artwork/michelangelo",
+        "/missions",
+        "/history"
+      ],
+      "dataIds": {
+        "artworkId": "michelangelo",
+        "missionId": "m-michelangelo",
+        "historyStoryId": "h-renaissance"
+      },
+      "integrationNote": "Narração oficial da página /artwork/michelangelo ('Paredes Que Contam Histórias') e do card 'Os Super Clássicos de Itália'.",
+      "originalFilename": "pincel_artista_michelangelo_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_michelangelo_01.mp3_76f3c1c7.mp3",
+      "durationSeconds": 12,
+      "fileSizeBytes": 288435,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_milhazes_01",
+      "slug": "milhazes_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Beatriz Milhazes",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Arte Contemporânea Brasileira",
+        "Formas Geométricas",
+        "Cores e Padrões"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "UniversalArtQuiz",
+        "ColorLabGame",
+        "Gallery"
+      ],
+      "routes": [
+        "/quizzes",
+        "/gallery"
+      ],
+      "dataIds": {
+        "universalQuizId": "beatriz-milhazes"
+      },
+      "integrationNote": "Tocar na questão 'beatriz-milhazes' em UniversalArtQuiz.tsx e no estudo de círculos/cores vibrantes.",
+      "originalFilename": "pincel_artista_milhazes_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_milhazes_01.mp3_861fc90a.mp3",
+      "durationSeconds": 11,
+      "fileSizeBytes": 258969,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_miro_01",
+      "slug": "miro_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Joan Miró",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Surrealismo Lúdico",
+        "Cores Primárias",
+        "Símbolos e Estrelas"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "ColorLabGame"
+      ],
+      "routes": [
+        "/artwork/artes-visuais-elementos",
+        "/quizzes"
+      ],
+      "dataIds": {
+        "artworkId": "artes-visuais-elementos"
+      },
+      "integrationNote": "Ótimo para o tema 'Cores e Linhas' (pontos, linhas e cores primárias) e inspiração para pintura abstrata infantil.",
+      "originalFilename": "pincel_artista_miro_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_miro_01.mp3_e91421db.mp3",
+      "durationSeconds": 11,
+      "fileSizeBytes": 274643,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_monet_01",
+      "slug": "monet_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Claude Monet",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Impressionismo",
+        "Luz Natural",
+        "Natureza e Jardins"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "UniversalArtQuiz",
+        "Gallery"
+      ],
+      "routes": [
+        "/quizzes",
+        "/gallery"
+      ],
+      "dataIds": {
+        "universalQuizId": "claude-monet"
+      },
+      "integrationNote": "Tocar no card da questão 'claude-monet' em UniversalArtQuiz.tsx ('Nenúfares e pontes japonesas').",
+      "originalFilename": "pincel_artista_monet_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_monet_01.mp3_c370adc9.mp3",
+      "durationSeconds": 11,
+      "fileSizeBytes": 258342,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_munch_01",
+      "slug": "munch_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Edvard Munch",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Expressionismo",
+        "Emoções na Arte",
+        "O Grito"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "UniversalArtQuiz",
+        "HistorySection"
+      ],
+      "routes": [
+        "/quizzes",
+        "/history"
+      ],
+      "dataIds": {},
+      "integrationNote": "Associar à leitura de sentimentos na arte e expandir perguntas sobre 'O Grito' no UniversalArtQuiz.",
+      "originalFilename": "pincel_artista_munch_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_munch_01.mp3_554cb875.mp3",
+      "durationSeconds": 9,
+      "fileSizeBytes": 222607,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_oiticica_01",
+      "slug": "oiticica_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Hélio Oiticica",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Arte Contemporânea Brasileira",
+        "Parangolés",
+        "Cor no Espaço e Dança"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "DanceTheatre",
+        "Gallery"
+      ],
+      "routes": [
+        "/dancetheatre",
+        "/gallery"
+      ],
+      "dataIds": {
+        "artworkId": "danca-elementos"
+      },
+      "integrationNote": "Conectar Parangolés (arte que se veste e dança) com 'Dança e Teatro' e 'O Corpo em Movimento'.",
+      "originalFilename": "pincel_artista_oiticica_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_oiticica_01.mp3_e307bf56.mp3",
+      "durationSeconds": 10,
+      "fileSizeBytes": 251446,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_palavra_cantada_01",
+      "slug": "palavra_cantada_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Palavra Cantada",
+      "subject": "Música",
+      "themes": [
+        "Música Infantil Brasileira",
+        "Ritmo e Brincadeira",
+        "Percepção Sonora"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "OurClasses",
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/classes",
+        "/artwork/origens-musica"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica",
+        "lessonId": "l-danca"
+      },
+      "integrationNote": "Integrar no passo '3. Ritmo das Palmas' da aula 'Dança e Nossos Ritmos' e na página 'Sons da Natureza'.",
+      "originalFilename": "pincel_artista_palavra_cantada_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_palavra_cantada_01.mp3_2316dc4b.mp3",
+      "durationSeconds": 12,
+      "fileSizeBytes": 286555,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_pedro_americo_01",
+      "slug": "pedro_americo_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Pedro Américo",
+      "subject": "História da Arte",
+      "themes": [
+        "Arte Acadêmica Brasileira",
+        "Pintura Histórica",
+        "Século XIX"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "HistorySection",
+        "Gallery"
+      ],
+      "routes": [
+        "/history",
+        "/gallery"
+      ],
+      "dataIds": {},
+      "integrationNote": "Usar na linha do tempo de História da Arte Brasileira como referência de pintura histórica.",
+      "originalFilename": "pincel_artista_pedro_americo_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_pedro_americo_01.mp3_d558e523.mp3",
+      "durationSeconds": 10,
+      "fileSizeBytes": 231384,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_picasso_01",
+      "slug": "picasso_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Pablo Picasso",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Cubismo",
+        "Formas Geométricas",
+        "Arte Moderna"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "UniversalArtQuiz",
+        "Gallery"
+      ],
+      "routes": [
+        "/quizzes",
+        "/gallery"
+      ],
+      "dataIds": {
+        "universalQuizId": "picasso-cubismo"
+      },
+      "integrationNote": "Tocar na questão 'picasso-cubismo' em UniversalArtQuiz.tsx e no estudo de formas geométricas.",
+      "originalFilename": "pincel_artista_picasso_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_picasso_01.mp3_2872c750.mp3",
+      "durationSeconds": 15,
+      "fileSizeBytes": 367430,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_portinari_01",
+      "slug": "portinari_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Cândido Portinari",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Modernismo Brasileiro",
+        "Infância e Brincadeiras",
+        "Murais Guerra e Paz"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "MissionsList",
+        "HistorySection",
+        "UniversalArtQuiz"
+      ],
+      "routes": [
+        "/artwork/candido-portinari",
+        "/missions",
+        "/history",
+        "/quizzes"
+      ],
+      "dataIds": {
+        "artworkId": "candido-portinari",
+        "missionId": "m-pipas",
+        "historyStoryId": "h-brazilian-moderns",
+        "universalQuizId": "portinari-murais"
+      },
+      "integrationNote": "Áudio principal de /artwork/candido-portinari ('Meninos Soltando Pipa'), história 'Nosso Brasil Multicultural' e quiz 'portinari-murais'.",
+      "originalFilename": "pincel_artista_portinari_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_portinari_01.mp3_e342b2bc.mp3",
+      "durationSeconds": 13,
+      "fileSizeBytes": 311005,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_rafael_01",
+      "slug": "rafael_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Rafael Sanzio",
+      "subject": "História da Arte",
+      "themes": [
+        "Renascimento",
+        "Harmonia e Perspectiva",
+        "Arte Clássica"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "HistorySection"
+      ],
+      "routes": [
+        "/history"
+      ],
+      "dataIds": {
+        "historyStoryId": "h-renaissance"
+      },
+      "integrationNote": "Complementar o card 'Os Super Clássicos de Itália' (Renascimento) ao lado de Da Vinci e Michelangelo.",
+      "originalFilename": "pincel_artista_rafael_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_rafael_01.mp3_598658d7.mp3",
+      "durationSeconds": 11,
+      "fileSizeBytes": 260850,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_raffi_01",
+      "slug": "raffi_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Raffi",
+      "subject": "Música",
+      "themes": [
+        "Música Infantil",
+        "Canções Educativas",
+        "Expressão Musical"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "OurClasses",
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/classes",
+        "/artwork/origens-musica"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica"
+      },
+      "integrationNote": "Opcional em trilha de referências musicais infantis internacionais dentro de 'Sons da Natureza'.",
+      "originalFilename": "pincel_artista_raffi_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_raffi_01.mp3_1ab83c55.mp3",
+      "durationSeconds": 8,
+      "fileSizeBytes": 199410,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_rembrandt_01",
+      "slug": "rembrandt_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Rembrandt",
+      "subject": "História da Arte",
+      "themes": [
+        "Barroco Holandês",
+        "Luz e Sombra",
+        "Retrato"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "HistorySection",
+        "Gallery"
+      ],
+      "routes": [
+        "/history",
+        "/gallery"
+      ],
+      "dataIds": {},
+      "integrationNote": "Parear com pincel_historia_barroco_01 em HistorySection.tsx para ilustrar o Barroco.",
+      "originalFilename": "pincel_artista_rembrandt_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_rembrandt_01.mp3_cc80aa35.mp3",
+      "durationSeconds": 9,
+      "fileSizeBytes": 219472,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_renoir_01",
+      "slug": "renoir_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Pierre-Auguste Renoir",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Impressionismo",
+        "Luz Solar",
+        "Cenas Cotidianas"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "Gallery",
+        "HistorySection"
+      ],
+      "routes": [
+        "/gallery",
+        "/history"
+      ],
+      "dataIds": {},
+      "integrationNote": "Associar a Claude Monet na trilha do Impressionismo e luz natural.",
+      "originalFilename": "pincel_artista_renoir_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_renoir_01.mp3_443fcc18.mp3",
+      "durationSeconds": 13,
+      "fileSizeBytes": 304736,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_segall_01",
+      "slug": "segall_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Lasar Segall",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Modernismo Brasileiro",
+        "Expressionismo",
+        "Diversidade Cultural"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "HistorySection",
+        "Gallery"
+      ],
+      "routes": [
+        "/history",
+        "/gallery"
+      ],
+      "dataIds": {
+        "historyStoryId": "h-brazilian-moderns"
+      },
+      "integrationNote": "Integrar à história do Modernismo no Brasil em HistorySection.tsx.",
+      "originalFilename": "pincel_artista_segall_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_segall_01.mp3_92c98926.mp3",
+      "durationSeconds": 11,
+      "fileSizeBytes": 255835,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_seurat_01",
+      "slug": "seurat_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Georges Seurat",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Pontilhismo",
+        "Ponto e Cor",
+        "Teoria Óptica das Cores"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "ColorLabGame"
+      ],
+      "routes": [
+        "/artwork/artes-visuais-elementos",
+        "/quizzes"
+      ],
+      "dataIds": {
+        "artworkId": "artes-visuais-elementos"
+      },
+      "integrationNote": "Parear diretamente com pincel_conceito_ponto_01 em 'Cores e Linhas' e no Lab. de Cores para ensinar Pontilhismo!",
+      "originalFilename": "pincel_artista_seurat_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_seurat_01.mp3_b4de913b.mp3",
+      "durationSeconds": 12,
+      "fileSizeBytes": 283420,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_tarsila_01",
+      "slug": "tarsila_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Tarsila do Amaral",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Modernismo Brasileiro",
+        "Abaporu & A Cuca",
+        "Cores do Brasil"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "MissionsList",
+        "QuizzesSection",
+        "HistorySection",
+        "UniversalArtQuiz"
+      ],
+      "routes": [
+        "/artwork/tarsila-amaral",
+        "/artwork/tarsila-monstros",
+        "/quizzes",
+        "/history"
+      ],
+      "dataIds": {
+        "artworkId": "tarsila-amaral",
+        "secondaryArtworkId": "tarsila-monstros",
+        "missionId": "m-abaporu",
+        "quizId": "q-tarsila",
+        "historyStoryId": "h-brazilian-moderns",
+        "universalQuizId": "tarsila-abaporu"
+      },
+      "integrationNote": "Áudio âncora para Abaporu (/artwork/tarsila-amaral), Os Monstros Amigos de Tarsila (/artwork/tarsila-monstros), Quiz 'q-tarsila' e História.",
+      "originalFilename": "pincel_artista_tarsila_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_tarsila_01.mp3_b54921f1.mp3",
+      "durationSeconds": 11,
+      "fileSizeBytes": 252073,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_tiqueque_01",
+      "slug": "tiqueque_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Tiquequê",
+      "subject": "Música",
+      "themes": [
+        "Música e Movimento",
+        "Percussão Corporal",
+        "Cultura Infantil"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "OurClasses",
+        "DanceTheatre"
+      ],
+      "routes": [
+        "/classes",
+        "/dancetheatre"
+      ],
+      "dataIds": {
+        "lessonId": "l-danca"
+      },
+      "integrationNote": "Excelente para o passo '3. Ritmo das Palmas' na aula 'Dança e Nossos Ritmos' (l-danca) e jogos corporais.",
+      "originalFilename": "pincel_artista_tiqueque_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_tiqueque_01.mp3_ddaad5f4.mp3",
+      "durationSeconds": 10,
+      "fileSizeBytes": 229503,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_toquinho_01",
+      "slug": "toquinho_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Toquinho",
+      "subject": "Música",
+      "themes": [
+        "Aquarela (Música)",
+        "MPB Infantil",
+        "Imaginação e Desenho"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "OurClasses",
+        "ArtworkDetail",
+        "ColorLabGame"
+      ],
+      "routes": [
+        "/classes",
+        "/artwork/artes-visuais-elementos",
+        "/quizzes"
+      ],
+      "dataIds": {
+        "artworkId": "artes-visuais-elementos",
+        "lessonId": "l-danca"
+      },
+      "integrationNote": "Conecta música com desenho e aquarela ('Numa folha qualquer eu desenho um sol amarelo') — parear com pincel_tecnica_aquarela_01!",
+      "originalFilename": "pincel_artista_toquinho_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_toquinho_01.mp3_9a6a83d3.mp3",
+      "durationSeconds": 9,
+      "fileSizeBytes": 209441,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_van_gogh_01",
+      "slug": "van_gogh_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Vincent van Gogh",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Pós-Impressionismo",
+        "A Noite Estrelada",
+        "Cores e Emoções"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "MissionsList",
+        "HistorySection",
+        "UniversalArtQuiz"
+      ],
+      "routes": [
+        "/artwork/vincent-van-gogh",
+        "/missions",
+        "/history",
+        "/quizzes"
+      ],
+      "dataIds": {
+        "artworkId": "vincent-van-gogh",
+        "missionId": "m-van-gogh",
+        "historyStoryId": "h-modern-europe",
+        "universalQuizId": "van-gogh-noite"
+      },
+      "integrationNote": "Áudio principal ao abrir /artwork/vincent-van-gogh ('Céu que Gira'), card 'O Céu Gira e Dança' e quiz 'van-gogh-noite'.",
+      "originalFilename": "pincel_artista_van_gogh_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_van_gogh_01.mp3_f0086dc1.mp3",
+      "durationSeconds": 14,
+      "fileSizeBytes": 334829,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_varejao_01",
+      "slug": "varejao_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Adriana Varejão",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Arte Contemporânea Brasileira",
+        "Azulejaria e Textura",
+        "História do Brasil"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "Gallery",
+        "UniversalArtQuiz"
+      ],
+      "routes": [
+        "/gallery",
+        "/quizzes"
+      ],
+      "dataIds": {},
+      "integrationNote": "Adicionar junto a Beatriz Milhazes e Vik Muniz na seção de Arte Contemporânea Brasileira.",
+      "originalFilename": "pincel_artista_varejao_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_varejao_01.mp3_a450f51b.mp3",
+      "durationSeconds": 13,
+      "fileSizeBytes": 318529,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_vik_muniz_01",
+      "slug": "vik_muniz_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Vik Muniz",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Arte Contemporânea",
+        "Materiais Inusitados",
+        "Fotografia e Colagem"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "UniversalArtQuiz",
+        "Gallery"
+      ],
+      "routes": [
+        "/quizzes",
+        "/gallery"
+      ],
+      "dataIds": {
+        "universalQuizId": "vik-muniz"
+      },
+      "integrationNote": "Tocar na questão 'vik-muniz' do UniversalArtQuiz.tsx ('chocolate, lixo e açúcar') e em atividades de materiais alternativos.",
+      "originalFilename": "pincel_artista_vik_muniz_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_vik_muniz_01.mp3_1c5878aa.mp3",
+      "durationSeconds": 13,
+      "fileSizeBytes": 311005,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_volpi_01",
+      "slug": "volpi_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Alfredo Volpi",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Bandeirinhas e Fachadas",
+        "Modernismo Brasileiro",
+        "Têmpera e Cores"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "HistorySection",
+        "ColorLabGame",
+        "Gallery"
+      ],
+      "routes": [
+        "/history",
+        "/quizzes",
+        "/gallery"
+      ],
+      "dataIds": {
+        "historyStoryId": "h-brazilian-moderns"
+      },
+      "integrationNote": "Conectar às festas populares brasileiras, bandeirinhas juninas e geometria colorida na Galeria.",
+      "originalFilename": "pincel_artista_volpi_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_volpi_01.mp3_f2f574cb.mp3",
+      "durationSeconds": 12,
+      "fileSizeBytes": 291570,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_wiggles_01",
+      "slug": "wiggles_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "The Wiggles",
+      "subject": "Música",
+      "themes": [
+        "Música Infantil",
+        "Dança e Movimento",
+        "Repertório Lúdico"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "OurClasses",
+        "DanceTheatre"
+      ],
+      "routes": [
+        "/classes",
+        "/dancetheatre"
+      ],
+      "dataIds": {
+        "lessonId": "l-danca"
+      },
+      "integrationNote": "Referência complementar para coreografias infantis em 'Dança e Nossos Ritmos'.",
+      "originalFilename": "pincel_artista_wiggles_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_wiggles_01.mp3_e15098e1.mp3",
+      "durationSeconds": 7,
+      "fileSizeBytes": 174333,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "artista_xuxa_01",
+      "slug": "xuxa_01",
+      "category": "artista",
+      "categoryLabel": "Artistas",
+      "title": "Xuxa",
+      "subject": "Música",
+      "themes": [
+        "Cultura Pop Infantil Brasileira",
+        "Dança e Brincadeira",
+        "Anos 80/90"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "OurClasses",
+        "DanceTheatre"
+      ],
+      "routes": [
+        "/classes",
+        "/dancetheatre"
+      ],
+      "dataIds": {
+        "lessonId": "l-danca"
+      },
+      "integrationNote": "Referência complementar de música infantil brasileira e coreografias em grupo.",
+      "originalFilename": "pincel_artista_xuxa_01.mp3",
+      "filePath": "/assets/aistudio/pincel_artista_xuxa_01.mp3_55bb9ac9.mp3",
+      "durationSeconds": 10,
+      "fileSizeBytes": 240788,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_altura_som_01",
+      "slug": "altura_som_01",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "Altura do Som (Grave e Agudo)",
+      "subject": "Música",
+      "themes": [
+        "Parâmetros do Som",
+        "Percepção Auditiva",
+        "Música na Escola"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "OurClasses"
+      ],
+      "routes": [
+        "/artwork/origens-musica",
+        "/classes"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica",
+        "lessonId": "l-danca"
+      },
+      "integrationNote": "Usar no painel de parâmetros sonoros dentro de 'Sons da Natureza' (/artwork/origens-musica).",
+      "originalFilename": "pincel_conceito_altura_som_01.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_altura_som_01.mp3_f5d1b740.mp3",
+      "durationSeconds": 10,
+      "fileSizeBytes": 230130,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_circulo_cromatico_01",
+      "slug": "circulo_cromatico_01",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "Círculo Cromático",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Teoria das Cores",
+        "Cores Primárias, Secundárias e Terciárias"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ColorLabGame",
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/quizzes",
+        "/artwork/artes-visuais-elementos"
+      ],
+      "dataIds": {
+        "artworkId": "artes-visuais-elementos"
+      },
+      "integrationNote": "Botão 'Explicação do Pincel' no topo do ColorLabGame.tsx (aba Lab. de Cores 🧪).",
+      "originalFilename": "pincel_conceito_circulo_cromatico_01.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_circulo_cromatico_01.mp3_62d38b33.mp3",
+      "durationSeconds": 16,
+      "fileSizeBytes": 395015,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_cor_01",
+      "slug": "cor_01",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "Conceito de Cor — Parte 1 (Introdução)",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Teoria das Cores",
+        "Elementos Visuais"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ColorLabGame",
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/quizzes",
+        "/artwork/artes-visuais-elementos"
+      ],
+      "dataIds": {
+        "artworkId": "artes-visuais-elementos",
+        "missionId": "m-cores-linhas"
+      },
+      "integrationNote": "Narração introdutória de cores em 'Cores e Linhas' e no ColorLabGame.tsx.",
+      "originalFilename": "pincel_conceito_cor_01.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_cor_01.mp3_889d6dea.mp3",
+      "durationSeconds": 16,
+      "fileSizeBytes": 382476,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_cor_02",
+      "slug": "cor_02",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "Conceito de Cor — Parte 2 (Cores Primárias)",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Cores Primárias",
+        "Vermelho, Amarelo e Azul"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ColorLabGame"
+      ],
+      "routes": [
+        "/quizzes"
+      ],
+      "dataIds": {
+        "artworkId": "artes-visuais-elementos"
+      },
+      "integrationNote": "Tocar ao selecionar ou filtrar cores do grupo 'primaria' no ColorLabGame.tsx.",
+      "originalFilename": "pincel_conceito_cor_02.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_cor_02.mp3_ba953cb9.mp3",
+      "durationSeconds": 17,
+      "fileSizeBytes": 414450,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_cor_03",
+      "slug": "cor_03",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "Conceito de Cor — Parte 3 (Cores Secundárias)",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Cores Secundárias",
+        "Mistura de Tintas"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ColorLabGame"
+      ],
+      "routes": [
+        "/quizzes"
+      ],
+      "dataIds": {
+        "artworkId": "artes-visuais-elementos"
+      },
+      "integrationNote": "Tocar quando o aluno mistura duas primárias e descobre Laranja, Verde ou Roxo no ColorLabGame.tsx.",
+      "originalFilename": "pincel_conceito_cor_03.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_cor_03.mp3_9c13fdb2.mp3",
+      "durationSeconds": 18,
+      "fileSizeBytes": 443916,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_cor_04",
+      "slug": "cor_04",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "Conceito de Cor — Parte 4 (Cores Terciárias)",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Cores Terciárias",
+        "Roda RYB"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ColorLabGame"
+      ],
+      "routes": [
+        "/quizzes"
+      ],
+      "dataIds": {
+        "artworkId": "artes-visuais-elementos"
+      },
+      "integrationNote": "Tocar quando o aluno gera uma cor terciária no Laboratório de Cores.",
+      "originalFilename": "pincel_conceito_cor_04.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_cor_04.mp3_e4b7346b.mp3",
+      "durationSeconds": 17,
+      "fileSizeBytes": 408808,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_cor_05",
+      "slug": "cor_05",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "Conceito de Cor — Parte 5 (Cores Quentes)",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Temperatura das Cores",
+        "Cores Quentes"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ColorLabGame",
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/quizzes",
+        "/artwork/artes-visuais-elementos"
+      ],
+      "dataIds": {
+        "artworkId": "artes-visuais-elementos"
+      },
+      "integrationNote": "Explicação de cores quentes (vermelho, laranja, amarelo) no Lab. de Cores e em 'Cores e Linhas'.",
+      "originalFilename": "pincel_conceito_cor_05.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_cor_05.mp3_627ebad0.mp3",
+      "durationSeconds": 12,
+      "fileSizeBytes": 295959,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_cor_06",
+      "slug": "cor_06",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "Conceito de Cor — Parte 6 (Cores Frias)",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Temperatura das Cores",
+        "Cores Frias"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ColorLabGame",
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/quizzes",
+        "/artwork/artes-visuais-elementos"
+      ],
+      "dataIds": {
+        "artworkId": "artes-visuais-elementos"
+      },
+      "integrationNote": "Explicação de cores frias (azul, verde, roxo) no Lab. de Cores e em 'Cores e Linhas'.",
+      "originalFilename": "pincel_conceito_cor_06.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_cor_06.mp3_8913781a.mp3",
+      "durationSeconds": 12,
+      "fileSizeBytes": 281539,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_cor_07",
+      "slug": "cor_07",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "Conceito de Cor — Parte 7 (Cores Neutras / Luz e Sombra)",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Cores Neutras",
+        "Branco, Preto e Marrom"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ColorLabGame"
+      ],
+      "routes": [
+        "/quizzes"
+      ],
+      "dataIds": {
+        "artworkId": "artes-visuais-elementos"
+      },
+      "integrationNote": "Tocar ao selecionar Branco, Preto ou Marrom no ColorLabGame.tsx ('Luz pura / Sombra pura').",
+      "originalFilename": "pincel_conceito_cor_07.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_cor_07.mp3_67bbf4d5.mp3",
+      "durationSeconds": 11,
+      "fileSizeBytes": 272762,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_cor_08",
+      "slug": "cor_08",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "Conceito de Cor — Parte 8 (Cores na Expressão)",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Cores e Sentimentos",
+        "Expressividade"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ColorLabGame",
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/quizzes",
+        "/artwork/artes-visuais-elementos"
+      ],
+      "dataIds": {
+        "artworkId": "artes-visuais-elementos",
+        "missionId": "m-cores-linhas"
+      },
+      "integrationNote": "Associar à atividade 'Pincelando Sentimentos' (m-cores-linhas) sobre como cores expressam emoções.",
+      "originalFilename": "pincel_conceito_cor_08.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_cor_08.mp3_0dd9dfae.mp3",
+      "durationSeconds": 23,
+      "fileSizeBytes": 561154,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_danca_01",
+      "slug": "danca_01",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "O que é Dança?",
+      "subject": "Dança",
+      "themes": [
+        "Conceito de Dança",
+        "Corpo e Expressão"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "OurClasses",
+        "DanceTheatre",
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/classes",
+        "/dancetheatre",
+        "/artwork/danca-elementos"
+      ],
+      "dataIds": {
+        "lessonId": "l-danca",
+        "artworkId": "danca-elementos"
+      },
+      "integrationNote": "Áudio introdutório da lição 'Dança e Nossos Ritmos' (OurClasses.tsx) e do módulo /dancetheatre.",
+      "originalFilename": "pincel_conceito_danca_01.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_danca_01.mp3_4e570a3a.mp3",
+      "durationSeconds": 38,
+      "fileSizeBytes": 906597,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_desenho_01",
+      "slug": "desenho_01",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "O que é Desenho?",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Elementos Visuais",
+        "Desenho e Traço"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "Gallery"
+      ],
+      "routes": [
+        "/artwork/artes-visuais-elementos",
+        "/artwork/arte-rupestre"
+      ],
+      "dataIds": {
+        "artworkId": "artes-visuais-elementos",
+        "secondaryArtworkId": "arte-rupestre"
+      },
+      "integrationNote": "Inserir em 'Cores e Linhas' e 'Pintura Rupestre' como base do ato de desenhar.",
+      "originalFilename": "pincel_conceito_desenho_01.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_desenho_01.mp3_6c9caba3.mp3",
+      "durationSeconds": 10,
+      "fileSizeBytes": 238907,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_duracao_01",
+      "slug": "duracao_01",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "Duração do Som (Curto e Longo)",
+      "subject": "Música",
+      "themes": [
+        "Parâmetros do Som",
+        "Tempo Musical"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "OurClasses"
+      ],
+      "routes": [
+        "/artwork/origens-musica",
+        "/classes"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica",
+        "lessonId": "l-danca"
+      },
+      "integrationNote": "Integrar no módulo de propriedades do som em 'Sons da Natureza'.",
+      "originalFilename": "pincel_conceito_duracao_01.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_duracao_01.mp3_4869b7e8.mp3",
+      "durationSeconds": 8,
+      "fileSizeBytes": 196275,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_elementos_danca_01",
+      "slug": "elementos_danca_01",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "Elementos da Dança (Corpo, Espaço e Tempo)",
+      "subject": "Dança",
+      "themes": [
+        "Movimento, Espaço e Tempo",
+        "Coreografia"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "DanceTheatre",
+        "MissionsList"
+      ],
+      "routes": [
+        "/artwork/danca-elementos",
+        "/dancetheatre",
+        "/missions"
+      ],
+      "dataIds": {
+        "artworkId": "danca-elementos",
+        "missionId": "m-danca-corpo"
+      },
+      "integrationNote": "Áudio principal de /artwork/danca-elementos ('O Corpo em Movimento') e da missão 'Estátua Animada!'.",
+      "originalFilename": "pincel_conceito_elementos_danca_01.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_elementos_danca_01.mp3_531105ea.mp3",
+      "durationSeconds": 27,
+      "fileSizeBytes": 648925,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_escala_cores_01",
+      "slug": "escala_cores_01",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "Escala de Cores e Tonalidades",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Teoria das Cores",
+        "Degradê e Matiz"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ColorLabGame"
+      ],
+      "routes": [
+        "/quizzes"
+      ],
+      "dataIds": {
+        "artworkId": "artes-visuais-elementos"
+      },
+      "integrationNote": "Botão educativo no ColorLabGame.tsx explicando tons pastéis (com branco) e tons escuros (com preto).",
+      "originalFilename": "pincel_conceito_escala_cores_01.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_escala_cores_01.mp3_0c93fd4e.mp3",
+      "durationSeconds": 13,
+      "fileSizeBytes": 302855,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_harmonia_cores_01",
+      "slug": "harmonia_cores_01",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "Harmonia das Cores (Complementares e Análogas)",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Cores Complementares",
+        "Composição Cromática"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ColorLabGame"
+      ],
+      "routes": [
+        "/quizzes"
+      ],
+      "dataIds": {
+        "artworkId": "artes-visuais-elementos"
+      },
+      "integrationNote": "Conectar diretamente ao COMPLEMENTARES_MAP dentro do ColorLabGame.tsx!",
+      "originalFilename": "pincel_conceito_harmonia_cores_01.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_harmonia_cores_01.mp3_a148f18f.mp3",
+      "durationSeconds": 18,
+      "fileSizeBytes": 420093,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_instrumentos_01",
+      "slug": "instrumentos_01",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "Instrumentos Musicais",
+      "subject": "Música",
+      "themes": [
+        "Famílias de Instrumentos",
+        "Cordas, Sopro e Percussão"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "DanceTheatre"
+      ],
+      "routes": [
+        "/artwork/origens-musica",
+        "/dancetheatre"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica"
+      },
+      "integrationNote": "Tocar em 'Sons da Natureza' (flautas, pandeiros, tamancos) e nos instrumentos das tradições em DanceTheatre.",
+      "originalFilename": "pincel_conceito_instrumentos_01.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_instrumentos_01.mp3_7565e434.mp3",
+      "durationSeconds": 12,
+      "fileSizeBytes": 290943,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_intensidade_01",
+      "slug": "intensidade_01",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "Intensidade do Som (Forte e Fraco)",
+      "subject": "Música",
+      "themes": [
+        "Parâmetros do Som",
+        "Dinâmica Musical"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "OurClasses",
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/classes",
+        "/artwork/origens-musica"
+      ],
+      "dataIds": {
+        "lessonId": "l-danca",
+        "artworkId": "origens-musica"
+      },
+      "integrationNote": "Vínculo exato com o passo 3 de 'Dança e Nossos Ritmos': 'batendo palmas no ritmo: fraco, fraco, FORTE!'.",
+      "originalFilename": "pincel_conceito_intensidade_01.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_intensidade_01.mp3_7fd5ca82.mp3",
+      "durationSeconds": 10,
+      "fileSizeBytes": 248938,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_linha_01",
+      "slug": "linha_01",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "A Linha na Arte",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Elementos Visuais",
+        "Linhas Retas e Curvas"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "MissionsList"
+      ],
+      "routes": [
+        "/artwork/artes-visuais-elementos",
+        "/missions"
+      ],
+      "dataIds": {
+        "artworkId": "artes-visuais-elementos",
+        "missionId": "m-cores-linhas"
+      },
+      "integrationNote": "Card interativo em /artwork/artes-visuais-elementos ('a LINHA é um ponto andando').",
+      "originalFilename": "pincel_conceito_linha_01.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_linha_01.mp3_a2fe895b.mp3",
+      "durationSeconds": 15,
+      "fileSizeBytes": 363041,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_melodia_01",
+      "slug": "melodia_01",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "Melodia",
+      "subject": "Música",
+      "themes": [
+        "Elementos da Música",
+        "Altura e Sucessão Sonora"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "OurClasses"
+      ],
+      "routes": [
+        "/artwork/origens-musica",
+        "/classes"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica",
+        "lessonId": "l-danca"
+      },
+      "integrationNote": "Explicar melodia em 'Sons da Natureza' e na aula de música/dança.",
+      "originalFilename": "pincel_conceito_melodia_01.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_melodia_01.mp3_55c7e8a1.mp3",
+      "durationSeconds": 9,
+      "fileSizeBytes": 208187,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_musica_01",
+      "slug": "musica_01",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "O que é Música?",
+      "subject": "Música",
+      "themes": [
+        "Conceito de Música",
+        "Som e Silêncio"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "MissionsList"
+      ],
+      "routes": [
+        "/artwork/origens-musica",
+        "/missions"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica",
+        "missionId": "m-sons-natureza"
+      },
+      "integrationNote": "Áudio de abertura da obra/lição 'Sons da Natureza' (/artwork/origens-musica).",
+      "originalFilename": "pincel_conceito_musica_01.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_musica_01.mp3_c054e10e.mp3",
+      "durationSeconds": 12,
+      "fileSizeBytes": 293451,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_musica_expressao_01",
+      "slug": "musica_expressao_01",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "Música como Expressão",
+      "subject": "Música",
+      "themes": [
+        "Sentimentos na Música",
+        "Comunicação Sonora"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "OurClasses"
+      ],
+      "routes": [
+        "/artwork/origens-musica",
+        "/classes"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica",
+        "lessonId": "l-danca"
+      },
+      "integrationNote": "Complementar o fechamento da lição de Música e Expressão Corporal.",
+      "originalFilename": "pincel_conceito_musica_expressao_01.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_musica_expressao_01.mp3_2485cb8f.mp3",
+      "durationSeconds": 9,
+      "fileSizeBytes": 219472,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_objetivos_danca_01",
+      "slug": "objetivos_danca_01",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "Objetivos e Benefícios da Dança",
+      "subject": "Dança",
+      "themes": [
+        "Corpo Saudável",
+        "Socialização e Alegria"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "DanceTheatre",
+        "OurClasses"
+      ],
+      "routes": [
+        "/dancetheatre",
+        "/classes"
+      ],
+      "dataIds": {
+        "lessonId": "l-danca",
+        "artworkId": "danca-elementos"
+      },
+      "integrationNote": "Exibir no painel pedagógico de DanceTheatre.tsx e OurClasses.tsx.",
+      "originalFilename": "pincel_conceito_objetivos_danca_01.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_objetivos_danca_01.mp3_1b0a3a58.mp3",
+      "durationSeconds": 17,
+      "fileSizeBytes": 408181,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_pintura_01",
+      "slug": "pintura_01",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "O que é Pintura?",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Linguagem Pictórica",
+        "Tintas e Suportes"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "Gallery"
+      ],
+      "routes": [
+        "/artwork/arte-rupestre",
+        "/artwork/artes-visuais-elementos"
+      ],
+      "dataIds": {
+        "artworkId": "artes-visuais-elementos",
+        "secondaryArtworkId": "arte-rupestre"
+      },
+      "integrationNote": "Narração introdutória para a seção de Pintura na Galeria e em 'Pintura Rupestre'.",
+      "originalFilename": "pincel_conceito_pintura_01.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_pintura_01.mp3_58bf32fb.mp3",
+      "durationSeconds": 13,
+      "fileSizeBytes": 319782,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_ponto_01",
+      "slug": "ponto_01",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "O Ponto na Arte",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Elementos Visuais",
+        "Menor Unidade Visual"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "UniversalArtQuiz"
+      ],
+      "routes": [
+        "/artwork/artes-visuais-elementos",
+        "/quizzes"
+      ],
+      "dataIds": {
+        "artworkId": "artes-visuais-elementos",
+        "universalQuizId": "yayoi-kusama"
+      },
+      "integrationNote": "Vincular a 'Cores e Linhas' ('o PONTO é a pecinha menor') e à questão 'yayoi-kusama' (bolinhas) e Georges Seurat.",
+      "originalFilename": "pincel_conceito_ponto_01.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_ponto_01.mp3_deae9fe1.mp3",
+      "durationSeconds": 19,
+      "fileSizeBytes": 455201,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_ritmo_01",
+      "slug": "ritmo_01",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "Ritmo",
+      "subject": "Música",
+      "themes": [
+        "Pulso e Compasso",
+        "Música e Dança"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "OurClasses",
+        "DanceTheatre",
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/classes",
+        "/dancetheatre",
+        "/artwork/origens-musica"
+      ],
+      "dataIds": {
+        "lessonId": "l-danca",
+        "artworkId": "origens-musica"
+      },
+      "integrationNote": "Tocar no passo '3. Ritmo das Palmas' da aula 'Dança e Nossos Ritmos' e na batida de tamancos do Coco de Roda.",
+      "originalFilename": "pincel_conceito_ritmo_01.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_ritmo_01.mp3_f5d1ba53.mp3",
+      "durationSeconds": 9,
+      "fileSizeBytes": 212576,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_som_01",
+      "slug": "som_01",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "O que é Som?",
+      "subject": "Música",
+      "themes": [
+        "Vibração Sonora",
+        "Paisagem Sonora"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "MissionsList"
+      ],
+      "routes": [
+        "/artwork/origens-musica",
+        "/missions"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica",
+        "missionId": "m-sons-natureza"
+      },
+      "integrationNote": "Botão de áudio principal junto a 'Caçador de Sons' e 'Sons da Natureza'.",
+      "originalFilename": "pincel_conceito_som_01.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_som_01.mp3_bbe2e388.mp3",
+      "durationSeconds": 8,
+      "fileSizeBytes": 201918,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_teatro_01",
+      "slug": "teatro_01",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "O que é Teatro?",
+      "subject": "Teatro",
+      "themes": [
+        "Ator, Personagem e Plateia",
+        "Jogo Simbólico"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "OurClasses",
+        "ArtworkDetail",
+        "DanceTheatre"
+      ],
+      "routes": [
+        "/classes",
+        "/artwork/teatro-elementos",
+        "/dancetheatre"
+      ],
+      "dataIds": {
+        "lessonId": "l-teatro",
+        "artworkId": "teatro-elementos",
+        "missionId": "m-teatro-faz-de-conta"
+      },
+      "integrationNote": "Áudio de abertura da aula 'Teatro na Escola Quirino' (l-teatro) e da obra 'O Jogo do Faz de Conta'.",
+      "originalFilename": "pincel_conceito_teatro_01.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_teatro_01.mp3_0e009ff3.mp3",
+      "durationSeconds": 22,
+      "fileSizeBytes": 516641,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_tipos_danca_01",
+      "slug": "tipos_danca_01",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "Tipos e Estilos de Dança",
+      "subject": "Dança",
+      "themes": [
+        "Diversidade Coreográfica",
+        "Danças Populares e Clássicas"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "DanceTheatre",
+        "OurClasses"
+      ],
+      "routes": [
+        "/dancetheatre",
+        "/classes"
+      ],
+      "dataIds": {
+        "lessonId": "l-danca"
+      },
+      "integrationNote": "Usar no menu seletor de estilos em DanceTheatre.tsx como introdução aos gêneros de dança.",
+      "originalFilename": "pincel_conceito_tipos_danca_01.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_tipos_danca_01.mp3_12378f77.mp3",
+      "durationSeconds": 30,
+      "fileSizeBytes": 711619,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "conceito_tipos_teatro_01",
+      "slug": "tipos_teatro_01",
+      "category": "conceito",
+      "categoryLabel": "Conceitos Fundamentais",
+      "title": "Tipos de Teatro",
+      "subject": "Teatro",
+      "themes": [
+        "Gêneros Teatrais",
+        "Palco, Rua, Sombras e Bonecos"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "OurClasses",
+        "DanceTheatre",
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/classes",
+        "/dancetheatre",
+        "/artwork/teatro-elementos"
+      ],
+      "dataIds": {
+        "lessonId": "l-teatro",
+        "artworkId": "teatro-elementos"
+      },
+      "integrationNote": "Índice de áudio para apresentar os 7 subtemas de teatro (comédia, dramático, fantoches, infantil, musical, rua, sombras).",
+      "originalFilename": "pincel_conceito_tipos_teatro_01.mp3",
+      "filePath": "/assets/aistudio/pincel_conceito_tipos_teatro_01.mp3_e7a1fcea.mp3",
+      "durationSeconds": 40,
+      "fileSizeBytes": 964275,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "cultura_arte_africana_01",
+      "slug": "arte_africana_01",
+      "category": "cultura",
+      "categoryLabel": "Cultura & Matriz",
+      "title": "Arte Africana",
+      "subject": "Cultura e Identidade",
+      "themes": [
+        "Matriz Africana",
+        "Padrões Geométricos",
+        "Cultura Ndebele e Ancestralidade"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "HistorySection",
+        "MissionsList"
+      ],
+      "routes": [
+        "/artwork/francina-ndimande",
+        "/history",
+        "/missions"
+      ],
+      "dataIds": {
+        "artworkId": "francina-ndimande",
+        "missionId": "m-francina-mural",
+        "historyStoryId": "h-women-power"
+      },
+      "integrationNote": "Tocar em /artwork/francina-ndimande ('Mural das Cores Gigantes' — Tribo Ndebele) e na missão 'Mosaicos Ndebele'.",
+      "originalFilename": "pincel_cultura_arte_africana_01.mp3",
+      "filePath": "/assets/aistudio/pincel_cultura_arte_africana_01.mp3_7a38bae5.mp3",
+      "durationSeconds": 20,
+      "fileSizeBytes": 481533,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "cultura_arte_indigena_01",
+      "slug": "arte_indigena_01",
+      "category": "cultura",
+      "categoryLabel": "Cultura & Matriz",
+      "title": "Arte Indígena",
+      "subject": "Cultura e Identidade",
+      "themes": [
+        "Povos Originários",
+        "Grafismos Sagrados",
+        "Cerâmica e Cestaria"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "HistorySection",
+        "UniversalArtQuiz"
+      ],
+      "routes": [
+        "/artwork/arte-indigena",
+        "/artwork/daiara-tukano-pers",
+        "/history",
+        "/quizzes"
+      ],
+      "dataIds": {
+        "artworkId": "arte-indigena",
+        "secondaryArtworkId": "daiara-tukano-pers",
+        "historyStoryId": "h-modern-indigenous",
+        "universalQuizId": "daniel-munduruku"
+      },
+      "integrationNote": "Tocar em 'Pinturas do Corpo e da Terra', 'A Voz Indígena Moderna' (Daiara Tukano) e história 'A Arte Sagrada da Floresta'.",
+      "originalFilename": "pincel_cultura_arte_indigena_01.mp3",
+      "filePath": "/assets/aistudio/pincel_cultura_arte_indigena_01.mp3_2aae4697.mp3",
+      "durationSeconds": 22,
+      "fileSizeBytes": 539838,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "cultura_mascaras_africanas_01",
+      "slug": "mascaras_africanas_01",
+      "category": "cultura",
+      "categoryLabel": "Cultura & Matriz",
+      "title": "Máscaras Africanas",
+      "subject": "Cultura e Identidade",
+      "themes": [
+        "Escultura e Simbolismo",
+        "Rituais e Teatro",
+        "Matriz Africana"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "DanceTheatre"
+      ],
+      "routes": [
+        "/artwork/francina-ndimande",
+        "/dancetheatre"
+      ],
+      "dataIds": {
+        "artworkId": "francina-ndimande"
+      },
+      "integrationNote": "Conectar com a tradição africana na Galeria e com o uso de máscaras cênicas em DanceTheatre.",
+      "originalFilename": "pincel_cultura_mascaras_africanas_01.mp3",
+      "filePath": "/assets/aistudio/pincel_cultura_mascaras_africanas_01.mp3_af7fb48a.mp3",
+      "durationSeconds": 19,
+      "fileSizeBytes": 452066,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "cultura_pintura_corporal_indigena_01",
+      "slug": "pintura_corporal_indigena_01",
+      "category": "cultura",
+      "categoryLabel": "Cultura & Matriz",
+      "title": "Pintura Corporal Indígena (Urucum e Jenipapo)",
+      "subject": "Cultura e Identidade",
+      "themes": [
+        "Grafismos Corporais",
+        "Tintas Naturais",
+        "Identidade Indígena"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "MissionsList",
+        "HistorySection"
+      ],
+      "routes": [
+        "/artwork/arte-indigena",
+        "/missions",
+        "/history"
+      ],
+      "dataIds": {
+        "artworkId": "arte-indigena",
+        "missionId": "m-pinturas-indigenas",
+        "historyStoryId": "h-modern-indigenous"
+      },
+      "integrationNote": "Áudio exato para /artwork/arte-indigena ('Pinturas do Corpo e da Terra') e missão 'Segredos Geométricos' (m-pinturas-indigenas).",
+      "originalFilename": "pincel_cultura_pintura_corporal_indigena_01.mp3",
+      "filePath": "/assets/aistudio/pincel_cultura_pintura_corporal_indigena_01.mp3_d2ca71f5.mp3",
+      "durationSeconds": 19,
+      "fileSizeBytes": 445797,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "danca_bale_01",
+      "slug": "bale_01",
+      "category": "danca",
+      "categoryLabel": "Danças",
+      "title": "Balé",
+      "subject": "Dança",
+      "themes": [
+        "Dança Clássica",
+        "Postura e Equilíbrio"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "DanceTheatre",
+        "OurClasses"
+      ],
+      "routes": [
+        "/dancetheatre",
+        "/classes"
+      ],
+      "dataIds": {
+        "lessonId": "l-danca"
+      },
+      "integrationNote": "Adicionar como novo card de tradição/estilo de dança no seletor de DanceTheatre.tsx (parear com Degas).",
+      "originalFilename": "pincel_danca_bale_01.mp3",
+      "filePath": "/assets/aistudio/pincel_danca_bale_01.mp3_feca4ee4.mp3",
+      "durationSeconds": 19,
+      "fileSizeBytes": 445170,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "danca_bumba_meu_boi_01",
+      "slug": "bumba_meu_boi_01",
+      "category": "danca",
+      "categoryLabel": "Danças",
+      "title": "Bumba Meu Boi",
+      "subject": "Dança",
+      "themes": [
+        "Folclore Brasileiro",
+        "Maranhão",
+        "Festa Popular e Teatro"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "DanceTheatre",
+        "ArtworkDetail",
+        "MissionsList",
+        "QuizzesSection"
+      ],
+      "routes": [
+        "/dancetheatre",
+        "/artwork/festa-boi",
+        "/missions",
+        "/quizzes"
+      ],
+      "dataIds": {
+        "traditionId": "boi",
+        "artworkId": "festa-boi",
+        "missionId": "m-boi",
+        "quizId": "q-boi"
+      },
+      "integrationNote": "Substitui/enriquece a 'Trilha Sonora' estática no palco de DanceTheatre.tsx quando 'Bumba Meu Boi' está selecionado, além de tocar em /artwork/festa-boi e quiz 'q-boi'!",
+      "originalFilename": "pincel_danca_bumba_meu_boi_01.mp3",
+      "filePath": "/assets/aistudio/pincel_danca_bumba_meu_boi_01.mp3_ab5f054c.mp3",
+      "durationSeconds": 19,
+      "fileSizeBytes": 446424,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "danca_caboclinho_01",
+      "slug": "caboclinho_01",
+      "category": "danca",
+      "categoryLabel": "Danças",
+      "title": "Caboclinhos",
+      "subject": "Dança",
+      "themes": [
+        "Folclore Nordestino",
+        "Pernambuco e Paraíba",
+        "Flautas e Arcos"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "DanceTheatre",
+        "ArtworkDetail",
+        "MissionsList"
+      ],
+      "routes": [
+        "/dancetheatre",
+        "/artwork/caboclinhos",
+        "/missions"
+      ],
+      "dataIds": {
+        "traditionId": "caboclos",
+        "artworkId": "caboclinhos",
+        "missionId": "m-caboclinhos"
+      },
+      "integrationNote": "Tocar no palco de DanceTheatre.tsx quando 'Caboclinhos' está ativo e na página /artwork/caboclinhos ('Eco das Flechas').",
+      "originalFilename": "pincel_danca_caboclinho_01.mp3",
+      "filePath": "/assets/aistudio/pincel_danca_caboclinho_01.mp3_6413ffc0.mp3",
+      "durationSeconds": 17,
+      "fileSizeBytes": 405673,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "danca_cavalo_marinho_01",
+      "slug": "cavalo_marinho_01",
+      "category": "danca",
+      "categoryLabel": "Danças",
+      "title": "Cavalo Marinho",
+      "subject": "Dança",
+      "themes": [
+        "Folclore Pernambucano",
+        "Teatro de Rua Dançado",
+        "Pandeiro e Rabeca"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "DanceTheatre",
+        "ArtworkDetail",
+        "MissionsList",
+        "OurClasses"
+      ],
+      "routes": [
+        "/dancetheatre",
+        "/artwork/cavalo-marinho",
+        "/missions",
+        "/classes"
+      ],
+      "dataIds": {
+        "traditionId": "marinho",
+        "artworkId": "cavalo-marinho",
+        "missionId": "m-cavalo-marinho",
+        "lessonId": "l-danca"
+      },
+      "integrationNote": "Tocar no palco DanceTheatre (tradition 'marinho'), no passo 2 da aula 'Dança e Nossos Ritmos' (l-danca) e em /artwork/cavalo-marinho.",
+      "originalFilename": "pincel_danca_cavalo_marinho_01.mp3",
+      "filePath": "/assets/aistudio/pincel_danca_cavalo_marinho_01.mp3_f505c5ac.mp3",
+      "durationSeconds": 17,
+      "fileSizeBytes": 406927,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "danca_coco_01",
+      "slug": "coco_01",
+      "category": "danca",
+      "categoryLabel": "Danças",
+      "title": "Coco de Roda",
+      "subject": "Dança",
+      "themes": [
+        "Folclore do Litoral",
+        "Tamanco de Madeira",
+        "Dança em Roda"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "DanceTheatre",
+        "ArtworkDetail",
+        "MissionsList",
+        "OurClasses"
+      ],
+      "routes": [
+        "/dancetheatre",
+        "/artwork/coco-roda",
+        "/missions",
+        "/classes"
+      ],
+      "dataIds": {
+        "traditionId": "coco",
+        "artworkId": "coco-roda",
+        "missionId": "m-coco-roda",
+        "lessonId": "l-danca"
+      },
+      "integrationNote": "Tocar no palco DanceTheatre (tradition 'coco'), no passo 1 da aula 'Dança e Nossos Ritmos' (l-danca) e em /artwork/coco-roda.",
+      "originalFilename": "pincel_danca_coco_01.mp3",
+      "filePath": "/assets/aistudio/pincel_danca_coco_01.mp3_7b222fb5.mp3",
+      "durationSeconds": 14,
+      "fileSizeBytes": 340471,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "danca_contemporanea_01",
+      "slug": "contemporanea_01",
+      "category": "danca",
+      "categoryLabel": "Danças",
+      "title": "Dança Contemporânea",
+      "subject": "Dança",
+      "themes": [
+        "Movimento Livre",
+        "Expressão Corporal Moderna"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "DanceTheatre",
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/dancetheatre",
+        "/artwork/danca-elementos"
+      ],
+      "dataIds": {
+        "artworkId": "danca-elementos"
+      },
+      "integrationNote": "Associar a 'O Corpo em Movimento' (/artwork/danca-elementos) e expandir estilos em DanceTheatre.tsx.",
+      "originalFilename": "pincel_danca_contemporanea_01.mp3",
+      "filePath": "/assets/aistudio/pincel_danca_contemporanea_01.mp3_6c564320.mp3",
+      "durationSeconds": 16,
+      "fileSizeBytes": 386238,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "danca_forro_01",
+      "slug": "forro_01",
+      "category": "danca",
+      "categoryLabel": "Danças",
+      "title": "Forró (Dança)",
+      "subject": "Dança",
+      "themes": [
+        "Cultura Nordestina",
+        "Dança a Dois",
+        "Ritmos Brasileiros"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "DanceTheatre",
+        "OurClasses"
+      ],
+      "routes": [
+        "/dancetheatre",
+        "/classes"
+      ],
+      "dataIds": {
+        "lessonId": "l-danca"
+      },
+      "integrationNote": "Adicionar à galeria de danças regionais brasileiras em DanceTheatre.tsx (parear com pincel_genero_forro_01).",
+      "originalFilename": "pincel_danca_forro_01.mp3",
+      "filePath": "/assets/aistudio/pincel_danca_forro_01.mp3_54799caf.mp3",
+      "durationSeconds": 15,
+      "fileSizeBytes": 358026,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "danca_frevo_01",
+      "slug": "frevo_01",
+      "category": "danca",
+      "categoryLabel": "Danças",
+      "title": "Frevo",
+      "subject": "Dança",
+      "themes": [
+        "Carnaval de Pernambuco",
+        "Patrimônio Imaterial",
+        "Sombrinha Colorida"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "DanceTheatre",
+        "OurClasses"
+      ],
+      "routes": [
+        "/dancetheatre",
+        "/classes"
+      ],
+      "dataIds": {
+        "lessonId": "l-danca"
+      },
+      "integrationNote": "Excelente adição para o bloco nordestino de DanceTheatre.tsx ao lado de Caboclinhos e Cavalo Marinho!",
+      "originalFilename": "pincel_danca_frevo_01.mp3",
+      "filePath": "/assets/aistudio/pincel_danca_frevo_01.mp3_12465f87.mp3",
+      "durationSeconds": 17,
+      "fileSizeBytes": 403165,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "danca_jazz_01",
+      "slug": "jazz_01",
+      "category": "danca",
+      "categoryLabel": "Danças",
+      "title": "Dança Jazz",
+      "subject": "Dança",
+      "themes": [
+        "Ritmo e Energia",
+        "Dança Cênica",
+        "Teatro Musical"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "DanceTheatre"
+      ],
+      "routes": [
+        "/dancetheatre"
+      ],
+      "dataIds": {},
+      "integrationNote": "Parear com pincel_teatro_musical_01 e pincel_genero_jazz_01 na seção de estilos de dança.",
+      "originalFilename": "pincel_danca_jazz_01.mp3",
+      "filePath": "/assets/aistudio/pincel_danca_jazz_01.mp3_f3050ae9.mp3",
+      "durationSeconds": 18,
+      "fileSizeBytes": 420720,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "danca_jongo_01",
+      "slug": "jongo_01",
+      "category": "danca",
+      "categoryLabel": "Danças",
+      "title": "Jongo",
+      "subject": "Dança",
+      "themes": [
+        "Cultura Afro-Brasileira",
+        "Tambores e Roda",
+        "Patrimônio Cultural"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "DanceTheatre",
+        "HistorySection"
+      ],
+      "routes": [
+        "/dancetheatre",
+        "/history"
+      ],
+      "dataIds": {
+        "lessonId": "l-danca"
+      },
+      "integrationNote": "Integrar em DanceTheatre.tsx junto ao Samba de Roda e Coco de Roda como dança de roda afro-brasileira.",
+      "originalFilename": "pincel_danca_jongo_01.mp3",
+      "filePath": "/assets/aistudio/pincel_danca_jongo_01.mp3_58223dae.mp3",
+      "durationSeconds": 17,
+      "fileSizeBytes": 407554,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "danca_samba_01",
+      "slug": "samba_01",
+      "category": "danca",
+      "categoryLabel": "Danças",
+      "title": "Samba (Dança)",
+      "subject": "Dança",
+      "themes": [
+        "Cultura Brasileira",
+        "Carnaval e Cadência",
+        "Identidade Nacional"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "DanceTheatre",
+        "OurClasses"
+      ],
+      "routes": [
+        "/dancetheatre",
+        "/classes"
+      ],
+      "dataIds": {
+        "lessonId": "l-danca"
+      },
+      "integrationNote": "Adicionar como tradição nacional em DanceTheatre.tsx (parear com pincel_genero_samba_01).",
+      "originalFilename": "pincel_danca_samba_01.mp3",
+      "filePath": "/assets/aistudio/pincel_danca_samba_01.mp3_842c0db8.mp3",
+      "durationSeconds": 17,
+      "fileSizeBytes": 396896,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "danca_samba_roda_01",
+      "slug": "samba_roda_01",
+      "category": "danca",
+      "categoryLabel": "Danças",
+      "title": "Samba de Roda",
+      "subject": "Dança",
+      "themes": [
+        "Recôncavo Baiano",
+        "Matriz Africana",
+        "Palmas e Pandeiro"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "DanceTheatre",
+        "OurClasses"
+      ],
+      "routes": [
+        "/dancetheatre",
+        "/classes"
+      ],
+      "dataIds": {
+        "lessonId": "l-danca"
+      },
+      "integrationNote": "Complementa diretamente 'Coco de Roda' e 'Ritmo das Palmas' na aula 'Dança e Nossos Ritmos'.",
+      "originalFilename": "pincel_danca_samba_roda_01.mp3",
+      "filePath": "/assets/aistudio/pincel_danca_samba_roda_01.mp3_54d4f957.mp3",
+      "durationSeconds": 16,
+      "fileSizeBytes": 376207,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "danca_sapateado_01",
+      "slug": "sapateado_01",
+      "category": "danca",
+      "categoryLabel": "Danças",
+      "title": "Sapateado",
+      "subject": "Dança",
+      "themes": [
+        "Percussão nos Pés",
+        "Ritmo Corporal"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "DanceTheatre",
+        "OurClasses"
+      ],
+      "routes": [
+        "/dancetheatre",
+        "/classes"
+      ],
+      "dataIds": {
+        "lessonId": "l-danca"
+      },
+      "integrationNote": "Relacionar com a batida dos tamancos do Coco de Roda como exemplo de dança que produz música com os pés.",
+      "originalFilename": "pincel_danca_sapateado_01.mp3",
+      "filePath": "/assets/aistudio/pincel_danca_sapateado_01.mp3_d5dc3208.mp3",
+      "durationSeconds": 16,
+      "fileSizeBytes": 381849,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "danca_urbana_01",
+      "slug": "urbana_01",
+      "category": "danca",
+      "categoryLabel": "Danças",
+      "title": "Danças Urbanas",
+      "subject": "Dança",
+      "themes": [
+        "Hip-Hop e Street Dance",
+        "Cultura Jovem",
+        "Ritmo Urbano"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "DanceTheatre"
+      ],
+      "routes": [
+        "/dancetheatre"
+      ],
+      "dataIds": {},
+      "integrationNote": "Parear com pincel_genero_hiphop_01 e pincel_teatro_rua_01 em módulo de artes urbanas.",
+      "originalFilename": "pincel_danca_urbana_01.mp3",
+      "filePath": "/assets/aistudio/pincel_danca_urbana_01.mp3_a05b283b.mp3",
+      "durationSeconds": 18,
+      "fileSizeBytes": 428243,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "genero_axe_01",
+      "slug": "axe_01",
+      "category": "genero",
+      "categoryLabel": "Gêneros Musicais",
+      "title": "Axé",
+      "subject": "Música",
+      "themes": [
+        "Gêneros Musicais Brasileiros",
+        "Bahia e Percussão"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "ArtworkDetail",
+        "OurClasses"
+      ],
+      "routes": [
+        "/artwork/origens-musica",
+        "/classes"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica"
+      },
+      "integrationNote": "Integrar no explorador de Gêneros Musicais dentro de 'Sons da Natureza' (/artwork/origens-musica) ou nova aula de Música.",
+      "originalFilename": "pincel_genero_axe_01.mp3",
+      "filePath": "/assets/aistudio/pincel_genero_axe_01.mp3_b265a0bb.mp3",
+      "durationSeconds": 9,
+      "fileSizeBytes": 215711,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "genero_blues_01",
+      "slug": "blues_01",
+      "category": "genero",
+      "categoryLabel": "Gêneros Musicais",
+      "title": "Blues",
+      "subject": "Música",
+      "themes": [
+        "Gêneros Musicais Mundiais",
+        "Raízes Afro-Americanas"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/artwork/origens-musica"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica"
+      },
+      "integrationNote": "Parte do catálogo sonoro de gêneros musicais para escuta comparativa.",
+      "originalFilename": "pincel_genero_blues_01.mp3",
+      "filePath": "/assets/aistudio/pincel_genero_blues_01.mp3_e2841a89.mp3",
+      "durationSeconds": 10,
+      "fileSizeBytes": 235773,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "genero_bossa_nova_01",
+      "slug": "bossa_nova_01",
+      "category": "genero",
+      "categoryLabel": "Gêneros Musicais",
+      "title": "Bossa Nova",
+      "subject": "Música",
+      "themes": [
+        "Gêneros Musicais Brasileiros",
+        "Violão e Suavidade"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "ArtworkDetail",
+        "OurClasses"
+      ],
+      "routes": [
+        "/artwork/origens-musica",
+        "/classes"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica"
+      },
+      "integrationNote": "Incluir no painel 'Estilos Musicais do Brasil' junto a MPB e Samba.",
+      "originalFilename": "pincel_genero_bossa_nova_01.mp3",
+      "filePath": "/assets/aistudio/pincel_genero_bossa_nova_01.mp3_ba079edc.mp3",
+      "durationSeconds": 8,
+      "fileSizeBytes": 203799,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "genero_country_01",
+      "slug": "country_01",
+      "category": "genero",
+      "categoryLabel": "Gêneros Musicais",
+      "title": "Country",
+      "subject": "Música",
+      "themes": [
+        "Gêneros Musicais Mundiais",
+        "Cordas e Violão"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/artwork/origens-musica"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica"
+      },
+      "integrationNote": "Parte da biblioteca de gêneros musicais em 'Sons da Natureza' / Aula de Música.",
+      "originalFilename": "pincel_genero_country_01.mp3",
+      "filePath": "/assets/aistudio/pincel_genero_country_01.mp3_8b5a81f4.mp3",
+      "durationSeconds": 9,
+      "fileSizeBytes": 206933,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "genero_forro_01",
+      "slug": "forro_01",
+      "category": "genero",
+      "categoryLabel": "Gêneros Musicais",
+      "title": "Forró (Gênero Musical)",
+      "subject": "Música",
+      "themes": [
+        "Gêneros Musicais Brasileiros",
+        "Sanfona, Zabumba e Triângulo"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "ArtworkDetail",
+        "DanceTheatre"
+      ],
+      "routes": [
+        "/artwork/origens-musica",
+        "/dancetheatre"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica"
+      },
+      "integrationNote": "Destacar o trio nordestino (sanfona, zabumba, triângulo) na aula de música e em DanceTheatre.",
+      "originalFilename": "pincel_genero_forro_01.mp3",
+      "filePath": "/assets/aistudio/pincel_genero_forro_01.mp3_2b00ef78.mp3",
+      "durationSeconds": 9,
+      "fileSizeBytes": 216337,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "genero_funk_01",
+      "slug": "funk_01",
+      "category": "genero",
+      "categoryLabel": "Gêneros Musicais",
+      "title": "Funk",
+      "subject": "Música",
+      "themes": [
+        "Gêneros Musicais Brasileiros",
+        "Batida e Cultura Periférica"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "ArtworkDetail",
+        "DanceTheatre"
+      ],
+      "routes": [
+        "/artwork/origens-musica",
+        "/dancetheatre"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica"
+      },
+      "integrationNote": "Parte do mapa de ritmos contemporâneos na aula de Música.",
+      "originalFilename": "pincel_genero_funk_01.mp3",
+      "filePath": "/assets/aistudio/pincel_genero_funk_01.mp3_fb030033.mp3",
+      "durationSeconds": 9,
+      "fileSizeBytes": 215711,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "genero_gospel_01",
+      "slug": "gospel_01",
+      "category": "genero",
+      "categoryLabel": "Gêneros Musicais",
+      "title": "Gospel",
+      "subject": "Música",
+      "themes": [
+        "Gêneros Musicais",
+        "Canto Coral e Harmonia"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/artwork/origens-musica"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica"
+      },
+      "integrationNote": "Exemplo de canto coral e harmonia vocal no painel de gêneros musicais.",
+      "originalFilename": "pincel_genero_gospel_01.mp3",
+      "filePath": "/assets/aistudio/pincel_genero_gospel_01.mp3_a21f6c2d.mp3",
+      "durationSeconds": 13,
+      "fileSizeBytes": 302855,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "genero_heavy_metal_01",
+      "slug": "heavy_metal_01",
+      "category": "genero",
+      "categoryLabel": "Gêneros Musicais",
+      "title": "Heavy Metal",
+      "subject": "Música",
+      "themes": [
+        "Gêneros Musicais Mundiais",
+        "Guitarras e Intensidade Forte"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/artwork/origens-musica"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica"
+      },
+      "integrationNote": "Excelente contraste sonoro para trabalhar 'Intensidade Forte' e timbres elétricos.",
+      "originalFilename": "pincel_genero_heavy_metal_01.mp3",
+      "filePath": "/assets/aistudio/pincel_genero_heavy_metal_01.mp3_26fcfa5a.mp3",
+      "durationSeconds": 9,
+      "fileSizeBytes": 208814,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "genero_hiphop_01",
+      "slug": "hiphop_01",
+      "category": "genero",
+      "categoryLabel": "Gêneros Musicais",
+      "title": "Hip-Hop",
+      "subject": "Música",
+      "themes": [
+        "Cultura Urbana",
+        "Ritmo e Poesia"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "ArtworkDetail",
+        "DanceTheatre"
+      ],
+      "routes": [
+        "/artwork/origens-musica",
+        "/dancetheatre"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica"
+      },
+      "integrationNote": "Conectar diretamente a pincel_danca_urbana_01 e pincel_genero_rap_01.",
+      "originalFilename": "pincel_genero_hiphop_01.mp3",
+      "filePath": "/assets/aistudio/pincel_genero_hiphop_01.mp3_351d62ad.mp3",
+      "durationSeconds": 10,
+      "fileSizeBytes": 247057,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "genero_house_01",
+      "slug": "house_01",
+      "category": "genero",
+      "categoryLabel": "Gêneros Musicais",
+      "title": "House",
+      "subject": "Música",
+      "themes": [
+        "Música Eletrônica",
+        "Pulso e Sintetizador"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/artwork/origens-musica"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica"
+      },
+      "integrationNote": "Mostrar música eletrônica e batida constante na aula de Música.",
+      "originalFilename": "pincel_genero_house_01.mp3",
+      "filePath": "/assets/aistudio/pincel_genero_house_01.mp3_02d54613.mp3",
+      "durationSeconds": 8,
+      "fileSizeBytes": 180602,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "genero_jazz_01",
+      "slug": "jazz_01",
+      "category": "genero",
+      "categoryLabel": "Gêneros Musicais",
+      "title": "Jazz",
+      "subject": "Música",
+      "themes": [
+        "Gêneros Musicais Mundiais",
+        "Improvisação e Metais"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "ArtworkDetail",
+        "DanceTheatre"
+      ],
+      "routes": [
+        "/artwork/origens-musica",
+        "/dancetheatre"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica"
+      },
+      "integrationNote": "Parear com pincel_danca_jazz_01 para explicar improvisação musical.",
+      "originalFilename": "pincel_genero_jazz_01.mp3",
+      "filePath": "/assets/aistudio/pincel_genero_jazz_01.mp3_9a4a2f9e.mp3",
+      "durationSeconds": 9,
+      "fileSizeBytes": 210695,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "genero_mpb_01",
+      "slug": "mpb_01",
+      "category": "genero",
+      "categoryLabel": "Gêneros Musicais",
+      "title": "MPB (Música Popular Brasileira)",
+      "subject": "Música",
+      "themes": [
+        "Gêneros Musicais Brasileiros",
+        "Poesia e Melodia"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "ArtworkDetail",
+        "OurClasses"
+      ],
+      "routes": [
+        "/artwork/origens-musica",
+        "/classes"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica"
+      },
+      "integrationNote": "Parear com Toquinho e Palavra Cantada no repertório brasileiro.",
+      "originalFilename": "pincel_genero_mpb_01.mp3",
+      "filePath": "/assets/aistudio/pincel_genero_mpb_01.mp3_6facb80d.mp3",
+      "durationSeconds": 12,
+      "fileSizeBytes": 277151,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "genero_pop_01",
+      "slug": "pop_01",
+      "category": "genero",
+      "categoryLabel": "Gêneros Musicais",
+      "title": "Pop",
+      "subject": "Música",
+      "themes": [
+        "Gêneros Musicais Mundiais",
+        "Canção Popular"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/artwork/origens-musica"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica"
+      },
+      "integrationNote": "Referência de música popular contemporânea no explorador de gêneros.",
+      "originalFilename": "pincel_genero_pop_01.mp3",
+      "filePath": "/assets/aistudio/pincel_genero_pop_01.mp3_e8cbb0fc.mp3",
+      "durationSeconds": 10,
+      "fileSizeBytes": 230130,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "genero_rap_01",
+      "slug": "rap_01",
+      "category": "genero",
+      "categoryLabel": "Gêneros Musicais",
+      "title": "Rap",
+      "subject": "Música",
+      "themes": [
+        "Rima e Ritmo",
+        "Cultura Hip-Hop"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "ArtworkDetail",
+        "DanceTheatre"
+      ],
+      "routes": [
+        "/artwork/origens-musica",
+        "/dancetheatre"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica"
+      },
+      "integrationNote": "Trabalhar ritmo falado, rima e poesia em sala de aula.",
+      "originalFilename": "pincel_genero_rap_01.mp3",
+      "filePath": "/assets/aistudio/pincel_genero_rap_01.mp3_e0ea9762.mp3",
+      "durationSeconds": 9,
+      "fileSizeBytes": 214457,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "genero_reggae_01",
+      "slug": "reggae_01",
+      "category": "genero",
+      "categoryLabel": "Gêneros Musicais",
+      "title": "Reggae",
+      "subject": "Música",
+      "themes": [
+        "Gêneros Musicais Mundiais",
+        "Contratempo e Cultura Jamaicana/Maranhense"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/artwork/origens-musica"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica"
+      },
+      "integrationNote": "Ótimo para demonstrar contratempo rítmico e forte presença no Maranhão.",
+      "originalFilename": "pincel_genero_reggae_01.mp3",
+      "filePath": "/assets/aistudio/pincel_genero_reggae_01.mp3_e56d390e.mp3",
+      "durationSeconds": 9,
+      "fileSizeBytes": 210695,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "genero_rock_01",
+      "slug": "rock_01",
+      "category": "genero",
+      "categoryLabel": "Gêneros Musicais",
+      "title": "Rock",
+      "subject": "Música",
+      "themes": [
+        "Gêneros Musicais Mundiais",
+        "Banda e Energia"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/artwork/origens-musica"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica"
+      },
+      "integrationNote": "Integrar ao jogo de adivinhação de gêneros e instrumentos elétricos.",
+      "originalFilename": "pincel_genero_rock_01.mp3",
+      "filePath": "/assets/aistudio/pincel_genero_rock_01.mp3_811493af.mp3",
+      "durationSeconds": 11,
+      "fileSizeBytes": 258342,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "genero_samba_01",
+      "slug": "samba_01",
+      "category": "genero",
+      "categoryLabel": "Gêneros Musicais",
+      "title": "Samba (Gênero Musical)",
+      "subject": "Música",
+      "themes": [
+        "Gêneros Musicais Brasileiros",
+        "Percussão e Cavaquinho"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "ArtworkDetail",
+        "DanceTheatre"
+      ],
+      "routes": [
+        "/artwork/origens-musica",
+        "/dancetheatre"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica"
+      },
+      "integrationNote": "Parear com Heitor dos Prazeres, Samba e Samba de Roda.",
+      "originalFilename": "pincel_genero_samba_01.mp3",
+      "filePath": "/assets/aistudio/pincel_genero_samba_01.mp3_43d89b39.mp3",
+      "durationSeconds": 9,
+      "fileSizeBytes": 221353,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "genero_techno_01",
+      "slug": "techno_01",
+      "category": "genero",
+      "categoryLabel": "Gêneros Musicais",
+      "title": "Techno",
+      "subject": "Música",
+      "themes": [
+        "Música Eletrônica",
+        "Timbres Sintéticos"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/artwork/origens-musica"
+      ],
+      "dataIds": {
+        "artworkId": "origens-musica"
+      },
+      "integrationNote": "Explorar sons sintéticos e batidas eletrônicas em 'Sons da Natureza'.",
+      "originalFilename": "pincel_genero_techno_01.mp3",
+      "filePath": "/assets/aistudio/pincel_genero_techno_01.mp3_2d913aa7.mp3",
+      "durationSeconds": 7,
+      "fileSizeBytes": 176840,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "historia_barroco_01",
+      "slug": "barroco_01",
+      "category": "historia",
+      "categoryLabel": "História da Arte",
+      "title": "Período Barroco",
+      "subject": "História da Arte",
+      "themes": [
+        "Períodos Históricos",
+        "Dramaticidade e Detalhes"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "HistorySection"
+      ],
+      "routes": [
+        "/history"
+      ],
+      "dataIds": {},
+      "integrationNote": "Adicionar novo card de período Barroco em HistorySection.tsx (entre Renascimento e Moderno), pareado com Caravaggio e Rembrandt.",
+      "originalFilename": "pincel_historia_barroco_01.mp3",
+      "filePath": "/assets/aistudio/pincel_historia_barroco_01.mp3_c719816a.mp3",
+      "durationSeconds": 24,
+      "fileSizeBytes": 583097,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "historia_classico_01",
+      "slug": "classico_01",
+      "category": "historia",
+      "categoryLabel": "História da Arte",
+      "title": "Período Clássico (Antiguidade Clássica)",
+      "subject": "História da Arte",
+      "themes": [
+        "Grécia e Roma",
+        "Proporção e Escultura"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "HistorySection"
+      ],
+      "routes": [
+        "/history"
+      ],
+      "dataIds": {},
+      "integrationNote": "Adicionar na linha do tempo de HistorySection.tsx logo após 'O Pincel de Caverna' (h-rock).",
+      "originalFilename": "pincel_historia_classico_01.mp3",
+      "filePath": "/assets/aistudio/pincel_historia_classico_01.mp3_54a17c4a.mp3",
+      "durationSeconds": 25,
+      "fileSizeBytes": 603159,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "historia_idade_media_01",
+      "slug": "idade_media_01",
+      "category": "historia",
+      "categoryLabel": "História da Arte",
+      "title": "Idade Média",
+      "subject": "História da Arte",
+      "themes": [
+        "Vitrais e Castelos",
+        "Arte Medieval"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "HistorySection"
+      ],
+      "routes": [
+        "/history"
+      ],
+      "dataIds": {},
+      "integrationNote": "Adicionar como card na linha do tempo em HistorySection.tsx antes do Renascimento.",
+      "originalFilename": "pincel_historia_idade_media_01.mp3",
+      "filePath": "/assets/aistudio/pincel_historia_idade_media_01.mp3_07db48b2.mp3",
+      "durationSeconds": 20,
+      "fileSizeBytes": 491564,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "historia_moderno_01",
+      "slug": "moderno_01",
+      "category": "historia",
+      "categoryLabel": "História da Arte",
+      "title": "Arte Moderna",
+      "subject": "História da Arte",
+      "themes": [
+        "Vanguardas e Modernismo",
+        "Liberdade de Cores e Formas"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "HistorySection"
+      ],
+      "routes": [
+        "/history"
+      ],
+      "dataIds": {
+        "historyStoryId": "h-modern-europe",
+        "secondaryHistoryStoryId": "h-brazilian-moderns"
+      },
+      "integrationNote": "Tocar ao expandir 'O Céu Gira e Dança' (h-modern-europe) e 'Nosso Brasil Multicultural' (h-brazilian-moderns) em HistorySection.tsx.",
+      "originalFilename": "pincel_historia_moderno_01.mp3",
+      "filePath": "/assets/aistudio/pincel_historia_moderno_01.mp3_32af1df5.mp3",
+      "durationSeconds": 18,
+      "fileSizeBytes": 432631,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "historia_renascimento_01",
+      "slug": "renascimento_01",
+      "category": "historia",
+      "categoryLabel": "História da Arte",
+      "title": "Renascimento",
+      "subject": "História da Arte",
+      "themes": [
+        "Da Vinci, Michelangelo e Rafael",
+        "Ciência e Perspectiva"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "HistorySection",
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/history",
+        "/artwork/leonardo-da-vinci",
+        "/artwork/michelangelo"
+      ],
+      "dataIds": {
+        "historyStoryId": "h-renaissance",
+        "artworkId": "leonardo-da-vinci"
+      },
+      "integrationNote": "Áudio oficial do card 'Os Super Clássicos de Itália' (h-renaissance) em HistorySection.tsx!",
+      "originalFilename": "pincel_historia_renascimento_01.mp3",
+      "filePath": "/assets/aistudio/pincel_historia_renascimento_01.mp3_3de21a8e.mp3",
+      "durationSeconds": 18,
+      "fileSizeBytes": 425735,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "historia_resumo_periodos_01",
+      "slug": "resumo_periodos_01",
+      "category": "historia",
+      "categoryLabel": "História da Arte",
+      "title": "Resumo dos Períodos da História da Arte",
+      "subject": "História da Arte",
+      "themes": [
+        "Linha do Tempo Completa",
+        "Visão Geral"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "HistorySection"
+      ],
+      "routes": [
+        "/history"
+      ],
+      "dataIds": {},
+      "integrationNote": "Botão principal 'Ouvir Resumo da Linha do Tempo' no cabeçalho de HistorySection.tsx!",
+      "originalFilename": "pincel_historia_resumo_periodos_01.mp3",
+      "filePath": "/assets/aistudio/pincel_historia_resumo_periodos_01.mp3_2bd14952.mp3",
+      "durationSeconds": 18,
+      "fileSizeBytes": 440782,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "historia_romantico_01",
+      "slug": "romantico_01",
+      "category": "historia",
+      "categoryLabel": "História da Arte",
+      "title": "Romantismo",
+      "subject": "História da Arte",
+      "themes": [
+        "Emoção e Natureza",
+        "Século XIX"
+      ],
+      "bindingType": "expansao_recomendada",
+      "targetModules": [
+        "HistorySection"
+      ],
+      "routes": [
+        "/history"
+      ],
+      "dataIds": {},
+      "integrationNote": "Adicionar card de Romantismo na linha do tempo em HistorySection.tsx (ponte entre Barroco e Arte Moderna).",
+      "originalFilename": "pincel_historia_romantico_01.mp3",
+      "filePath": "/assets/aistudio/pincel_historia_romantico_01.mp3_5af3fde9.mp3",
+      "durationSeconds": 24,
+      "fileSizeBytes": 564289,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "historia_teatro_01",
+      "slug": "teatro_01",
+      "category": "historia",
+      "categoryLabel": "História da Arte",
+      "title": "História do Teatro",
+      "subject": "Teatro",
+      "themes": [
+        "Origens do Teatro",
+        "Máscaras e Palcos"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "OurClasses",
+        "HistorySection",
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/classes",
+        "/history",
+        "/artwork/teatro-elementos"
+      ],
+      "dataIds": {
+        "lessonId": "l-teatro",
+        "artworkId": "teatro-elementos"
+      },
+      "integrationNote": "Áudio complementar para a aula 'Teatro na Escola Quirino' (l-teatro) e seção de História.",
+      "originalFilename": "pincel_historia_teatro_01.mp3",
+      "filePath": "/assets/aistudio/pincel_historia_teatro_01.mp3_9f79c181.mp3",
+      "durationSeconds": 32,
+      "fileSizeBytes": 758013,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "padrao_resposta_01",
+      "slug": "resposta_01",
+      "category": "padrao",
+      "categoryLabel": "Sistema / Mascote",
+      "title": "Resposta Padrão do Pincel (Feedback de Sistema)",
+      "subject": "Sistema",
+      "themes": [
+        "Mascote Pincel",
+        "Feedback Interativo",
+        "Quizzes e Missões"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "QuizzesSection",
+        "UniversalArtQuiz",
+        "ArtworkDetail",
+        "ColorLabGame",
+        "OurClasses"
+      ],
+      "routes": [
+        "/quizzes",
+        "/missions",
+        "/classes"
+      ],
+      "dataIds": {},
+      "integrationNote": "Som padrão do mascote Pincel para respostas, transições de lição ou confirmação de missões em todo o app.",
+      "originalFilename": "pincel_padrao_resposta_01.mp3",
+      "filePath": "/assets/aistudio/pincel_padrao_resposta_01.mp3_56929939.mp3",
+      "durationSeconds": 21,
+      "fileSizeBytes": 505356,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "teatro_comedia_01",
+      "slug": "comedia_01",
+      "category": "teatro",
+      "categoryLabel": "Formas de Teatro",
+      "title": "Teatro de Comédia",
+      "subject": "Teatro",
+      "themes": [
+        "Humor e Risada",
+        "Palhaços e Circo"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "OurClasses",
+        "ArtworkDetail",
+        "DanceTheatre"
+      ],
+      "routes": [
+        "/classes",
+        "/artwork/circo-magia",
+        "/dancetheatre"
+      ],
+      "dataIds": {
+        "lessonId": "l-teatro",
+        "artworkId": "circo-magia",
+        "missionId": "m-lona-magica"
+      },
+      "integrationNote": "Conectar à aula 'Teatro na Escola Quirino' e à obra 'A Lona Mágica' (/artwork/circo-magia).",
+      "originalFilename": "pincel_teatro_comedia_01.mp3",
+      "filePath": "/assets/aistudio/pincel_teatro_comedia_01.mp3_7004517f.mp3",
+      "durationSeconds": 11,
+      "fileSizeBytes": 260223,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "teatro_dramatico_01",
+      "slug": "dramatico_01",
+      "category": "teatro",
+      "categoryLabel": "Formas de Teatro",
+      "title": "Teatro Dramático",
+      "subject": "Teatro",
+      "themes": [
+        "Emoções em Cena",
+        "Expressão Facial e Corporal"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "OurClasses",
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/classes",
+        "/artwork/teatro-elementos"
+      ],
+      "dataIds": {
+        "lessonId": "l-teatro",
+        "artworkId": "teatro-elementos"
+      },
+      "integrationNote": "Associar ao passo '1. O Corpo Expressivo' da aula 'Teatro na Escola Quirino' (l-teatro).",
+      "originalFilename": "pincel_teatro_dramatico_01.mp3",
+      "filePath": "/assets/aistudio/pincel_teatro_dramatico_01.mp3_edd4c239.mp3",
+      "durationSeconds": 13,
+      "fileSizeBytes": 313513,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "teatro_fantoches_01",
+      "slug": "fantoches_01",
+      "category": "teatro",
+      "categoryLabel": "Formas de Teatro",
+      "title": "Teatro de Fantoches",
+      "subject": "Teatro",
+      "themes": [
+        "Bonecos e Manipulação",
+        "Objeto Mágico"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "OurClasses",
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/classes",
+        "/artwork/teatro-elementos"
+      ],
+      "dataIds": {
+        "lessonId": "l-teatro",
+        "artworkId": "teatro-elementos"
+      },
+      "integrationNote": "Associar ao passo '2. O Objeto Mágico' da aula 'Teatro na Escola Quirino' (l-teatro).",
+      "originalFilename": "pincel_teatro_fantoches_01.mp3",
+      "filePath": "/assets/aistudio/pincel_teatro_fantoches_01.mp3_d22759e3.mp3",
+      "durationSeconds": 14,
+      "fileSizeBytes": 342352,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "teatro_infantil_01",
+      "slug": "infantil_01",
+      "category": "teatro",
+      "categoryLabel": "Formas de Teatro",
+      "title": "Teatro Infantil",
+      "subject": "Teatro",
+      "themes": [
+        "Faz de Conta",
+        "Imaginação na Escola"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "OurClasses",
+        "ArtworkDetail",
+        "MissionsList"
+      ],
+      "routes": [
+        "/classes",
+        "/artwork/teatro-elementos",
+        "/missions"
+      ],
+      "dataIds": {
+        "lessonId": "l-teatro",
+        "artworkId": "teatro-elementos",
+        "missionId": "m-teatro-faz-de-conta"
+      },
+      "integrationNote": "Tocar na aula 'Teatro na Escola Quirino' (l-teatro) e na missão 'A Varinha do Ator'.",
+      "originalFilename": "pincel_teatro_infantil_01.mp3",
+      "filePath": "/assets/aistudio/pincel_teatro_infantil_01.mp3_7e279934.mp3",
+      "durationSeconds": 13,
+      "fileSizeBytes": 314140,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "teatro_musical_01",
+      "slug": "musical_01",
+      "category": "teatro",
+      "categoryLabel": "Formas de Teatro",
+      "title": "Teatro Musical",
+      "subject": "Teatro",
+      "themes": [
+        "Teatro, Dança e Música",
+        "Canto em Cena"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "DanceTheatre",
+        "OurClasses"
+      ],
+      "routes": [
+        "/dancetheatre",
+        "/classes"
+      ],
+      "dataIds": {
+        "lessonId": "l-teatro",
+        "secondaryLessonId": "l-danca"
+      },
+      "integrationNote": "Ponte ideal entre o módulo 'Dança e Teatro' (DanceTheatre.tsx) e as aulas de Teatro e Dança.",
+      "originalFilename": "pincel_teatro_musical_01.mp3",
+      "filePath": "/assets/aistudio/pincel_teatro_musical_01.mp3_b3116f67.mp3",
+      "durationSeconds": 14,
+      "fileSizeBytes": 344860,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "teatro_rua_01",
+      "slug": "rua_01",
+      "category": "teatro",
+      "categoryLabel": "Formas de Teatro",
+      "title": "Teatro de Rua",
+      "subject": "Teatro",
+      "themes": [
+        "Espaço Público",
+        "Cavalo Marinho e Folguedos"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "DanceTheatre",
+        "ArtworkDetail"
+      ],
+      "routes": [
+        "/dancetheatre",
+        "/artwork/cavalo-marinho"
+      ],
+      "dataIds": {
+        "artworkId": "cavalo-marinho",
+        "traditionId": "marinho"
+      },
+      "integrationNote": "Conectar diretamente à descrição de Cavalo Marinho ('Um teatro dançado na rua') em DanceTheatre.tsx!",
+      "originalFilename": "pincel_teatro_rua_01.mp3",
+      "filePath": "/assets/aistudio/pincel_teatro_rua_01.mp3_daae2a8d.mp3",
+      "durationSeconds": 11,
+      "fileSizeBytes": 258969,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "teatro_sombras_01",
+      "slug": "sombras_01",
+      "category": "teatro",
+      "categoryLabel": "Formas de Teatro",
+      "title": "Teatro de Sombras",
+      "subject": "Teatro",
+      "themes": [
+        "Luz, Sombra e Silhuetas",
+        "Iluminação Cênica"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "DanceTheatre",
+        "OurClasses"
+      ],
+      "routes": [
+        "/dancetheatre",
+        "/classes"
+      ],
+      "dataIds": {
+        "lessonId": "l-teatro"
+      },
+      "integrationNote": "Vincular ao controle 'Iluminação (Sol/Lua)' no palco virtual de DanceTheatre.tsx!",
+      "originalFilename": "pincel_teatro_sombras_01.mp3",
+      "filePath": "/assets/aistudio/pincel_teatro_sombras_01.mp3_898cda1c.mp3",
+      "durationSeconds": 12,
+      "fileSizeBytes": 294078,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "tecnica_aquarela_01",
+      "slug": "aquarela_01",
+      "category": "tecnica",
+      "categoryLabel": "Técnicas Artísticas",
+      "title": "Técnica de Aquarela",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Técnicas de Pintura",
+        "Água e Transparência"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "ColorLabGame"
+      ],
+      "routes": [
+        "/artwork/artes-visuais-elementos",
+        "/quizzes"
+      ],
+      "dataIds": {
+        "artworkId": "artes-visuais-elementos",
+        "missionId": "m-cores-linhas"
+      },
+      "integrationNote": "Disponibilizar no ateliê de 'Cores e Linhas' (/artwork/artes-visuais-elementos) e na missão 'Pincelando Sentimentos'.",
+      "originalFilename": "pincel_tecnica_aquarela_01.mp3",
+      "filePath": "/assets/aistudio/pincel_tecnica_aquarela_01.mp3_832dd024.mp3",
+      "durationSeconds": 19,
+      "fileSizeBytes": 467113,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "tecnica_colagem_01",
+      "slug": "colagem_01",
+      "category": "tecnica",
+      "categoryLabel": "Técnicas Artísticas",
+      "title": "Técnica de Colagem",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Recorte e Textura",
+        "Papel e Materiais Diversos"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "HistorySection"
+      ],
+      "routes": [
+        "/artwork/artes-visuais-elementos",
+        "/history"
+      ],
+      "dataIds": {
+        "artworkId": "artes-visuais-elementos",
+        "historyStoryId": "h-women-power"
+      },
+      "integrationNote": "Conectar a 'Cores e Linhas' e à dica criativa com papéis em HistorySection.tsx.",
+      "originalFilename": "pincel_tecnica_colagem_01.mp3",
+      "filePath": "/assets/aistudio/pincel_tecnica_colagem_01.mp3_756aab43.mp3",
+      "durationSeconds": 19,
+      "fileSizeBytes": 456455,
+      "bitrateKbps": 192
+    },
+    {
+      "id": "tecnica_pintura_oleo_01",
+      "slug": "pintura_oleo_01",
+      "category": "tecnica",
+      "categoryLabel": "Técnicas Artísticas",
+      "title": "Técnica de Pintura a Óleo",
+      "subject": "Artes Visuais",
+      "themes": [
+        "Pintura Clássica e Moderna",
+        "Textura e Pinceladas"
+      ],
+      "bindingType": "mapeado_direto",
+      "targetModules": [
+        "ArtworkDetail",
+        "Gallery"
+      ],
+      "routes": [
+        "/artwork/vincent-van-gogh",
+        "/artwork/leonardo-da-vinci"
+      ],
+      "dataIds": {
+        "artworkId": "vincent-van-gogh",
+        "secondaryArtworkId": "leonardo-da-vinci"
+      },
+      "integrationNote": "Explicar as pinceladas grossas de Van Gogh e as camadas suaves de Leonardo da Vinci na Galeria.",
+      "originalFilename": "pincel_tecnica_pintura_oleo_01.mp3",
+      "filePath": "/assets/aistudio/pincel_tecnica_pintura_oleo_01.mp3_2fdbea36.mp3",
+      "durationSeconds": 19,
+      "fileSizeBytes": 460217,
+      "bitrateKbps": 192
+    }
+  ]
+}
