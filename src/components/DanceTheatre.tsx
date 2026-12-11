@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Sparkles, Star, Moon, Sun, Music, Smile } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
 import PincelAudioButton from "./PincelAudioButton";
+import { PINCEL_MAGICO_ICON } from "../utils/quirinoAudio";
 
 interface Tradition {
   id: string;
@@ -127,7 +128,7 @@ export default function DanceTheatre({ onAddPoints }: { onAddPoints: (pts: numbe
         <div className="text-center md:text-left flex flex-col gap-2">
           <h1 className="text-4xl font-black text-gray-900 tracking-tight">Dança e Teatro Mágico 🎭💃</h1>
           <p className="text-lg text-gray-500 font-bold">
-            Gerencie seu palco virtual, ouça o Pincel e dance as tradições brasileiras e do mundo!
+            Gerencie seu palco virtual, ouça o Pincel Mágico e dance as tradições brasileiras e do mundo!
           </p>
         </div>
         <PincelAudioButton trackId="conceito_objetivos_danca_01" label="Por que Dançamos?" />
@@ -244,7 +245,7 @@ export default function DanceTheatre({ onAddPoints }: { onAddPoints: (pts: numbe
                 <PincelAudioButton
                   trackId={selectedTradition.audioId}
                   compact
-                  label={`Ouvir Pincel: ${selectedTradition.name}`}
+                  label={`Pincel Mágico: ${selectedTradition.name}`}
                 />
               </div>
             </div>
@@ -285,8 +286,13 @@ export default function DanceTheatre({ onAddPoints }: { onAddPoints: (pts: numbe
           {/* Extra Pincel Audio Links for Selected Tradition */}
           {selectedTradition.extraAudioIds && selectedTradition.extraAudioIds.length > 0 && (
             <div className="bg-white rounded-[28px] p-5 border-4 border-yellow-100 shadow-sm space-y-3">
-              <span className="text-xs font-black text-orange-600 uppercase tracking-wider block">
-                🎙️ Aprofunde com o Pincel sobre este estilo:
+              <span className="text-xs font-black text-orange-600 uppercase tracking-wider flex items-center gap-2">
+                <img
+                  src={PINCEL_MAGICO_ICON}
+                  alt="Pincel Mágico"
+                  className="w-5 h-5 rounded-full object-cover border border-orange-300 shrink-0"
+                />
+                Aprofunde com o Pincel Mágico sobre este estilo:
               </span>
               <div className="flex flex-wrap gap-2">
                 {selectedTradition.extraAudioIds.map((id) => (

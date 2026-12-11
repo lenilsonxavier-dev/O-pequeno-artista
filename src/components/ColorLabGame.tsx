@@ -306,7 +306,7 @@ export default function ColorLabGame({ onAddPoints }: ColorLabGameProps) {
                       ? "conceito_harmonia_cores_01"
                       : "conceito_cor_01"
                   }
-                  label="Ouvir Pincel"
+                  label="Ouvir Pincel Mágico"
                   compact
                   onNewDiscovery={() => onAddPoints(10)}
                 />

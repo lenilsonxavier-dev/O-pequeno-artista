@@ -5,6 +5,7 @@ import { ArrowRight, CheckCircle2, Pause, Play, Search, Sparkles, Volume2 } from
 import {
   catalog,
   getListenedAudioIds,
+  PINCEL_MAGICO_ICON,
   SUBJECT_META,
   SUBJECT_TABS,
   togglePincelAudio,
@@ -80,13 +81,18 @@ export default function AudioStudio({ onAddPoints }: AudioStudioProps) {
         <div className="relative z-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div className="space-y-2 max-w-2xl">
             <span className="inline-flex items-center gap-2 bg-white/20 px-4 py-1 rounded-full text-xs font-black uppercase tracking-wider">
-              <Volume2 className="w-4 h-4" /> Rádio & Estúdio do Pincel
+              <Volume2 className="w-4 h-4" /> Rádio & Estúdio Pincel Mágico
             </span>
-            <h1 className="text-3xl md:text-4xl font-black leading-tight drop-shadow-sm">
-              🎙️ Sons do Pincel: Aprenda Ouvindo!
+            <h1 className="text-3xl md:text-4xl font-black leading-tight drop-shadow-sm flex items-center gap-3">
+              <img
+                src={PINCEL_MAGICO_ICON}
+                alt="Pincel Mágico"
+                className="w-12 h-12 rounded-full border-3 border-yellow-200 shadow-md object-cover shrink-0"
+              />
+              <span>Pincel Mágico: Aprenda Ouvindo!</span>
             </h1>
             <p className="text-white/95 font-bold text-sm md:text-base">
-              Explore as 132 narrações mágicas sobre artistas, cores, ritmos, danças e histórias. Cada novo áudio ouvido dá +10 estrelas! ⭐
+              Explore as 132 narrações mágicas do Pincel Mágico sobre artistas, cores, ritmos, danças e histórias. Cada novo áudio ouvido dá +10 estrelas! ⭐
             </p>
           </div>
 

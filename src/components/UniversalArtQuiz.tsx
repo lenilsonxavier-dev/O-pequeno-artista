@@ -427,7 +427,7 @@ export default function UniversalArtQuiz({ onAddPoints }: UniversalArtQuizProps)
                         ))}
                         <PincelAudioButton
                           trackId="padrao_resposta_01"
-                          label="Recado do Pincel"
+                          label="Recado do Pincel Mágico"
                           compact
                           onNewDiscovery={() => onAddPoints(10)}
                         />

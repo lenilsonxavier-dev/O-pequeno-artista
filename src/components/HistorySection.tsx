@@ -1,7 +1,8 @@
 import { useState } from "react";
-import { Heart, Volume2 } from "lucide-react";
+import { Heart } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
 import PincelAudioButton from "./PincelAudioButton";
+import { PINCEL_MAGICO_ICON } from "../utils/quirinoAudio";
 
 interface HistoryStory {
   id: string;
@@ -137,7 +138,7 @@ export default function HistorySection() {
         <div className="text-center md:text-left flex flex-col gap-2">
           <h1 className="text-4xl font-black text-gray-900 tracking-tight">Histórias Curtas da Arte 📚✨</h1>
           <p className="text-lg text-gray-500 font-bold">
-            Viaje no tempo com lendas divertidas, ouça o Pincel e descubra os segredos dos criadores!
+            Viaje no tempo com lendas divertidas, ouça o Pincel Mágico e descubra os segredos dos criadores!
           </p>
         </div>
         <PincelAudioButton
@@ -188,8 +189,12 @@ export default function HistorySection() {
                     {story.audioIds.length > 0 && (
                       <div className="bg-amber-50 p-5 rounded-[24px] border-2 border-amber-200 space-y-3">
                         <div className="flex items-center gap-2 text-xs font-black text-amber-900 uppercase tracking-wider">
-                          <Volume2 className="w-4 h-4 text-orange-500" />
-                          Ouça a narração do Pincel sobre essa época
+                          <img
+                            src={PINCEL_MAGICO_ICON}
+                            alt="Pincel Mágico"
+                            className="w-5 h-5 rounded-full object-cover border border-amber-400 shrink-0"
+                          />
+                          Ouça a narração do Pincel Mágico sobre essa época
                         </div>
                         <div className="flex flex-wrap gap-2">
                           {story.audioIds.map((id) => (

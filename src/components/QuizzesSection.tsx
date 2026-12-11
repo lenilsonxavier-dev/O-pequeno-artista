@@ -245,7 +245,7 @@ export default function QuizzesSection({ points, onAddPoints }: QuizzesSectionPr
                     >
                       <PincelAudioButton
                         trackId={getAudiosForArtwork(activeQuiz.artworkId)[0]?.id || "padrao_resposta_01"}
-                        label="Ouvir dica do Pincel"
+                        label="Ouvir dica do Pincel Mágico"
                         compact
                         onNewDiscovery={() => onAddPoints(10)}
                       />

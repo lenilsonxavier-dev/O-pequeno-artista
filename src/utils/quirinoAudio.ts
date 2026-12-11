@@ -22,7 +22,7 @@ export const SUBJECT_META: Record<
 > = {
   Todos: {
     emoji: '🌈',
-    description: 'Todas as obras, aulas, brincadeiras e 132 áudios do Pincel em um só lugar!',
+    description: 'Todas as obras, aulas, brincadeiras e 132 áudios do Pincel Mágico em um só lugar!',
     accent: 'bg-orange-500 text-white border-orange-600',
   },
   'Artes Visuais': {
@@ -95,6 +95,8 @@ export function resolveAudioUrl(filePath: string): string {
   const base = import.meta.env.BASE_URL || '/';
   return `${base}${filePath.replace(/^\//, '')}`;
 }
+
+export const PINCEL_MAGICO_ICON = resolveAudioUrl('/assets/aistudio/image_f4b60227.png');
 
 export function getAudioById(trackId: string): AudioTrack | undefined {
   return catalog.tracks.find((t) => t.id === trackId);

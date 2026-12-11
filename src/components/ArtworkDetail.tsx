@@ -8,7 +8,7 @@ import {
 } from "lucide-react";
 import ArtImage from "./ArtImage";
 import PincelAudioButton from "./PincelAudioButton";
-import { catalog, getArtworkSubject, getAudiosForArtwork, SUBJECT_META } from "../utils/quirinoAudio";
+import { catalog, getArtworkSubject, getAudiosForArtwork, PINCEL_MAGICO_ICON, SUBJECT_META } from "../utils/quirinoAudio";
 
 interface ArtworkDetailProps {
   completedMissions?: string[];
@@ -1181,7 +1181,7 @@ export default function ArtworkDetail({ completedMissions = [], onCompleteMissio
                           <span className="text-3xl animate-bounce">🥳🎉🏆🎈 ⭐+{selectedMission.rewardPoints}</span>
                           <PincelAudioButton
                             trackId={getAudiosForArtwork(artwork.id)[0]?.id || "padrao_resposta_01"}
-                            label="Ouvir recado do Pincel"
+                            label="Ouvir recado do Pincel Mágico"
                             compact
                             onNewDiscovery={() => onAddPoints?.(10)}
                           />
@@ -1231,7 +1231,12 @@ export default function ArtworkDetail({ completedMissions = [], onCompleteMissio
                           {artworkAudios.length > 0 && (
                             <div className="bg-yellow-50 p-5 rounded-[32px] border-4 border-yellow-200 space-y-3">
                               <h4 className="font-black text-base text-amber-950 uppercase tracking-wider flex items-center gap-2">
-                                🎙️ Narrações do Pincel sobre este tema (+10⭐ por áudio novo!)
+                                <img
+                                  src={PINCEL_MAGICO_ICON}
+                                  alt="Pincel Mágico"
+                                  className="w-6 h-6 rounded-full object-cover border border-amber-400 shrink-0"
+                                />
+                                Narrações do Pincel Mágico sobre este tema (+10⭐ por áudio novo!)
                               </h4>
                               <div className="flex flex-wrap gap-2.5">
                                 {artworkAudios.map((track) => (
@@ -1248,8 +1253,13 @@ export default function ArtworkDetail({ completedMissions = [], onCompleteMissio
 
                           {musicGenres.length > 0 && (
                             <div className="bg-emerald-50 p-5 rounded-[32px] border-4 border-emerald-200 space-y-3">
-                              <h4 className="font-black text-base text-emerald-950 uppercase tracking-wider">
-                                🎵 Explorar os 18 Gêneros Musicais com o Pincel
+                              <h4 className="font-black text-base text-emerald-950 uppercase tracking-wider flex items-center gap-2">
+                                <img
+                                  src={PINCEL_MAGICO_ICON}
+                                  alt="Pincel Mágico"
+                                  className="w-6 h-6 rounded-full object-cover border border-emerald-400 shrink-0"
+                                />
+                                Explorar os 18 Gêneros Musicais com o Pincel Mágico
                               </h4>
                               <p className="text-xs font-bold text-emerald-900">
                                 Do Samba e Bossa Nova ao Rock, Jazz, Hip Hop e MPB — toque em qualquer ritmo para ouvir!

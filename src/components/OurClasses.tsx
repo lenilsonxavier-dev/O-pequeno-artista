@@ -1,36 +1,37 @@
 import { useState } from "react";
 import { lessons } from "../data";
-import { ChevronRight, CheckCircle2, ChevronLeft, ArrowLeft, Volume2 } from "lucide-react";
+import { ChevronRight, CheckCircle2, ChevronLeft, ArrowLeft } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
 import PincelAudioButton from "./PincelAudioButton";
+import { PINCEL_MAGICO_ICON } from "../utils/quirinoAudio";
 
 const LESSON_STEP_AUDIOS: Record<string, Record<number, { trackIds: string[]; label: string }>> = {
   "l-teatro": {
     0: {
       trackIds: ["conceito_teatro_01", "teatro_dramatico_01"],
-      label: "🎙️ Pincel explica o Teatro e o Corpo Expressivo:",
+      label: "Pincel Mágico explica o Teatro e o Corpo Expressivo:",
     },
     1: {
       trackIds: ["teatro_fantoches_01", "teatro_infantil_01"],
-      label: "🎙️ Pincel conta sobre Fantoches e Teatro Infantil:",
+      label: "Pincel Mágico conta sobre Fantoches e Teatro Infantil:",
     },
     2: {
       trackIds: ["conceito_tipos_teatro_01", "historia_teatro_01", "teatro_comedia_01"],
-      label: "🎙️ Explore tipos e história do Teatro com o Pincel:",
+      label: "Explore tipos e história do Teatro com o Pincel Mágico:",
     },
   },
   "l-danca": {
     0: {
       trackIds: ["conceito_danca_01", "danca_coco_01"],
-      label: "🎙️ Pincel explica a Dança e o Coco de Roda:",
+      label: "Pincel Mágico explica a Dança e o Coco de Roda:",
     },
     1: {
       trackIds: ["danca_cavalo_marinho_01", "conceito_elementos_danca_01"],
-      label: "🎙️ Ouça sobre o Cavalo Marinho e os Elementos da Dança:",
+      label: "Ouça com o Pincel Mágico sobre o Cavalo Marinho e os Elementos da Dança:",
     },
     2: {
       trackIds: ["conceito_ritmo_01", "conceito_intensidade_01", "artista_palavra_cantada_01", "artista_tiqueque_01"],
-      label: "🎙️ Ritmo, Intensidade e Música para Brincar:",
+      label: "Ritmo, Intensidade e Música para Brincar com o Pincel Mágico:",
     },
   },
 };
@@ -74,7 +75,7 @@ export default function OurClasses({ onAddPoints }: { onAddPoints: (pts: number)
             <div className="text-center md:text-left flex flex-col gap-2">
               <h1 className="text-4xl font-black text-gray-900 tracking-tight">🎒 Nossas Aulas na Escola!</h1>
               <p className="text-lg text-gray-500 font-bold">
-                Leia e ouça o Pincel nas nossas aulas de artes e ganhe 200 estrelas por lição!
+                Leia e ouça o Pincel Mágico nas nossas aulas de artes e ganhe 200 estrelas por lição!
               </p>
             </div>
 
@@ -94,7 +95,7 @@ export default function OurClasses({ onAddPoints }: { onAddPoints: (pts: number)
                       <div className="space-y-2">
                         <h3 className="text-2xl font-black text-gray-900 leading-tight">{lesson.title}</h3>
                         <p className="text-gray-500 font-bold">{lesson.description}</p>
-                        <PincelAudioButton trackId={introAudio} compact label="Ouvir introdução do Pincel" />
+                        <PincelAudioButton trackId={introAudio} compact label="Ouvir introdução do Pincel Mágico" />
                       </div>
                     </div>
 
@@ -169,7 +170,11 @@ export default function OurClasses({ onAddPoints }: { onAddPoints: (pts: number)
                 {stepAudioGroup && (
                   <div className="bg-yellow-50 border-3 border-yellow-200 rounded-[28px] p-5 space-y-3">
                     <div className="flex items-center gap-2 text-sm font-black text-orange-900">
-                      <Volume2 className="w-4 h-4 text-orange-500 shrink-0" />
+                      <img
+                        src={PINCEL_MAGICO_ICON}
+                        alt="Pincel Mágico"
+                        className="w-6 h-6 rounded-full object-cover border border-amber-400 shrink-0"
+                      />
                       <span>{stepAudioGroup.label}</span>
                     </div>
                     <div className="flex flex-wrap gap-2.5">
