@@ -1,0 +1,210 @@
+import { useState } from "react";
+import { lessons } from "../data";
+import { ChevronRight, CheckCircle2, ChevronLeft, ArrowLeft, Volume2 } from "lucide-react";
+import { motion, AnimatePresence } from "motion/react";
+import PincelAudioButton from "./PincelAudioButton";
+
+const LESSON_STEP_AUDIOS: Record<string, Record<number, { trackIds: string[]; label: string }>> = {
+  "l-teatro": {
+    0: {
+      trackIds: ["conceito_teatro_01", "teatro_dramatico_01"],
+      label: "🎙️ Pincel explica o Teatro e o Corpo Expressivo:",
+    },
+    1: {
+      trackIds: ["teatro_fantoches_01", "teatro_infantil_01"],
+      label: "🎙️ Pincel conta sobre Fantoches e Teatro Infantil:",
+    },
+    2: {
+      trackIds: ["conceito_tipos_teatro_01", "historia_teatro_01", "teatro_comedia_01"],
+      label: "🎙️ Explore tipos e história do Teatro com o Pincel:",
+    },
+  },
+  "l-danca": {
+    0: {
+      trackIds: ["conceito_danca_01", "danca_coco_01"],
+      label: "🎙️ Pincel explica a Dança e o Coco de Roda:",
+    },
+    1: {
+      trackIds: ["danca_cavalo_marinho_01", "conceito_elementos_danca_01"],
+      label: "🎙️ Ouça sobre o Cavalo Marinho e os Elementos da Dança:",
+    },
+    2: {
+      trackIds: ["conceito_ritmo_01", "conceito_intensidade_01", "artista_palavra_cantada_01", "artista_tiqueque_01"],
+      label: "🎙️ Ritmo, Intensidade e Música para Brincar:",
+    },
+  },
+};
+
+export default function OurClasses({ onAddPoints }: { onAddPoints: (pts: number) => void }) {
+  const [selectedLessonId, setSelectedLessonId] = useState<string | null>(null);
+  const [stepIndex, setStepIndex] = useState(0);
+  const [completedLessons, setCompletedLessons] = useState<string[]>([]);
+
+  const activeLesson = lessons.find((l) => l.id === selectedLessonId);
+  const stepAudioGroup = activeLesson ? LESSON_STEP_AUDIOS[activeLesson.id]?.[stepIndex] : undefined;
+
+  const startLesson = (id: string) => {
+    setSelectedLessonId(id);
+    setStepIndex(0);
+  };
+
+  const handleNextStep = () => {
+    if (!activeLesson) return;
+    if (stepIndex < activeLesson.steps.length - 1) {
+      setStepIndex((p) => p + 1);
+    } else {
+      if (!completedLessons.includes(activeLesson.id)) {
+        setCompletedLessons([...completedLessons, activeLesson.id]);
+        onAddPoints(200);
+      }
+      setSelectedLessonId(null);
+    }
+  };
+
+  return (
+    <div className="max-w-4xl mx-auto pb-20 space-y-12">
+      <AnimatePresence mode="wait">
+        {!selectedLessonId ? (
+          <motion.div
+            initial={{ opacity: 0, y: 15 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -15 }}
+            className="space-y-8"
+          >
+            <div className="text-center md:text-left flex flex-col gap-2">
+              <h1 className="text-4xl font-black text-gray-900 tracking-tight">🎒 Nossas Aulas na Escola!</h1>
+              <p className="text-lg text-gray-500 font-bold">
+                Leia e ouça o Pincel nas nossas aulas de artes e ganhe 200 estrelas por lição!
+              </p>
+            </div>
+
+            <div className="grid gap-6">
+              {lessons.map((lesson) => {
+                const isFinished = completedLessons.includes(lesson.id);
+                const introAudio = lesson.id === "l-teatro" ? "conceito_teatro_01" : "conceito_danca_01";
+                return (
+                  <div
+                    key={lesson.id}
+                    className={`rounded-[32px] p-8 border-4 transition-all shadow-md flex flex-col md:flex-row items-center justify-between gap-6 ${isFinished ? "bg-green-50 border-green-200" : "bg-white border-yellow-100 hover:border-orange-200"}`}
+                  >
+                    <div className="flex items-center gap-5">
+                      <div className="w-16 h-16 rounded-[20px] bg-amber-100 flex items-center justify-center text-3xl shrink-0">
+                        {lesson.id === "l-teatro" ? "🎭" : "💃"}
+                      </div>
+                      <div className="space-y-2">
+                        <h3 className="text-2xl font-black text-gray-900 leading-tight">{lesson.title}</h3>
+                        <p className="text-gray-500 font-bold">{lesson.description}</p>
+                        <PincelAudioButton trackId={introAudio} compact label="Ouvir introdução do Pincel" />
+                      </div>
+                    </div>
+
+                    <div className="flex items-center gap-4 shrink-0 w-full md:w-auto">
+                      {isFinished && (
+                        <span className="text-green-600 font-black flex items-center gap-1.5 text-base bg-white border border-green-300 px-4 py-2 rounded-full shadow-sm">
+                          <CheckCircle2 className="w-5 h-5" /> Concluído!
+                        </span>
+                      )}
+                      <button
+                        onClick={() => startLesson(lesson.id)}
+                        className="flex-1 md:flex-none bg-orange-500 hover:bg-orange-600 text-white font-black px-6 py-4 rounded-2xl transition-all shadow-md active:scale-95 flex items-center justify-center gap-2 cursor-pointer"
+                      >
+                        Estudar! <ChevronRight className="w-5 h-5" />
+                      </button>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </motion.div>
+        ) : (
+          <motion.div
+            key="lesson-reading-flow"
+            initial={{ opacity: 0, scale: 0.95 }}
+            animate={{ opacity: 1, scale: 1 }}
+            exit={{ opacity: 0, scale: 0.95 }}
+            className="bg-white rounded-[40px] p-8 md:p-12 border-8 border-yellow-100 shadow-2xl relative overflow-hidden"
+          >
+            <div className="absolute top-0 left-0 w-full h-4 bg-orange-500" />
+
+            <button
+              onClick={() => setSelectedLessonId(null)}
+              className="inline-flex items-center gap-2 text-orange-500 font-black mb-8 hover:underline cursor-pointer"
+            >
+              <ArrowLeft className="w-5 h-5" /> Voltar para Nossas Aulas
+            </button>
+
+            {activeLesson && (
+              <div className="space-y-8">
+                <div className="flex items-center justify-between">
+                  <span className="font-extrabold text-orange-500 uppercase text-xs sm:text-sm tracking-wider">
+                    {activeLesson.title}
+                  </span>
+                  <span className="font-black text-gray-400 text-xs sm:text-sm tabular-nums">
+                    Parte {stepIndex + 1} de {activeLesson.steps.length}
+                  </span>
+                </div>
+
+                {/* Progress bar */}
+                <div className="w-full bg-gray-50 h-3 rounded-full overflow-hidden border border-gray-100">
+                  <div
+                    className="bg-orange-500 h-full rounded-full transition-all duration-300"
+                    style={{ width: `${((stepIndex + 1) / activeLesson.steps.length) * 100}%` }}
+                  />
+                </div>
+
+                {/* Illustrated Step Card */}
+                <div className="bg-orange-50 rounded-[32px] p-8 md:p-12 border-4 border-orange-100 text-center space-y-6 relative overflow-hidden">
+                  <span className="text-8xl block animate-bounce [animation-delay:0.1s] select-none">
+                    {activeLesson.steps[stepIndex].emoji}
+                  </span>
+                  <h2 className="text-3xl font-black text-orange-950">
+                    {activeLesson.steps[stepIndex].title}
+                  </h2>
+                  <p className="text-xl md:text-2xl text-orange-900 font-bold leading-relaxed max-w-2xl mx-auto">
+                    {activeLesson.steps[stepIndex].text}
+                  </p>
+                </div>
+
+                {/* Pincel Audio Cards for this lesson step */}
+                {stepAudioGroup && (
+                  <div className="bg-yellow-50 border-3 border-yellow-200 rounded-[28px] p-5 space-y-3">
+                    <div className="flex items-center gap-2 text-sm font-black text-orange-900">
+                      <Volume2 className="w-4 h-4 text-orange-500 shrink-0" />
+                      <span>{stepAudioGroup.label}</span>
+                    </div>
+                    <div className="flex flex-wrap gap-2.5">
+                      {stepAudioGroup.trackIds.map((id) => (
+                        <PincelAudioButton key={id} trackId={id} compact />
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                {/* Navigation Buttons inside lesson */}
+                <div className="flex justify-between items-center pt-4">
+                  <button
+                    disabled={stepIndex === 0}
+                    onClick={() => setStepIndex((p) => p - 1)}
+                    className="px-6 py-4 rounded-2xl bg-gray-50 text-gray-600 font-bold flex items-center gap-2 border border-gray-200 disabled:opacity-40 cursor-pointer"
+                  >
+                    <ChevronLeft className="w-5 h-5" /> Anterior
+                  </button>
+                  <button
+                    onClick={handleNextStep}
+                    className="px-8 py-4 bg-orange-500 hover:bg-orange-600 text-white font-black text-xl rounded-2xl shadow-lg hover:scale-103 flex items-center gap-2 active:scale-95 cursor-pointer"
+                  >
+                    {stepIndex < activeLesson.steps.length - 1 ? (
+                      <>Seguinte <ChevronRight className="w-6 h-6" /></>
+                    ) : (
+                      <>Concluir e Ganhar Estrelas! 🎉</>
+                    )}
+                  </button>
+                </div>
+              </div>
+            )}
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </div>
+  );
+}
