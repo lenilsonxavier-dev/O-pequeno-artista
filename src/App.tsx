@@ -66,8 +66,11 @@ export default function App() {
       return;
     }
 
-    if (audio.src !== new URL(track.filePath, window.location.origin).href) {
-      audio.src = track.filePath;
+    const resolvedUrl = `${import.meta.env.BASE_URL}${track.filePath.replace(/^\//, '')}`;
+    const absoluteUrl = new URL(resolvedUrl, window.location.href).href;
+
+    if (audio.src !== absoluteUrl) {
+      audio.src = resolvedUrl;
       setCurrentTime(0);
       setDuration(track.durationSeconds);
     }
@@ -525,7 +528,7 @@ export default function App() {
           <span>Quirinins Áudio · Catálogo curricular de 132 faixas para PQAQuirino</span>
           <div className="flex items-center gap-4">
             <a
-              href="/quirino-audio-catalog.json"
+              href={`${import.meta.env.BASE_URL}quirino-audio-catalog.json`}
               target="_blank"
               rel="noreferrer"
               className="hover:text-slate-900 underline underline-offset-4"

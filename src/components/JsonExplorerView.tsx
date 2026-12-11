@@ -18,9 +18,20 @@ export interface QuirinoAudioTrack {
   subject: string;
   category: string;
   themes: string[];
+  originalFilename: string;
   filePath: string;
   routes: string[];
   dataIds: Record<string, string | undefined>;
+}
+
+// Se você exportar a pasta public/assets/aistudio/ daqui do AI Studio, use 'aistudio'.
+// Se subir os MP3 originais direto do seu PC para public/audio/, use 'local'.
+const AUDIO_SOURCE_MODE: 'aistudio' | 'local' = 'aistudio';
+
+function resolveAudioUrl(track: QuirinoAudioTrack): string {
+  return AUDIO_SOURCE_MODE === 'aistudio'
+    ? track.filePath
+    : \`/audio/\${track.originalFilename}\`;
 }
 
 export function getAudioById(trackId: string): QuirinoAudioTrack | undefined {
@@ -52,7 +63,7 @@ export function playPincelAudio(trackId: string, onEnded?: () => void): HTMLAudi
     activeAudio.currentTime = 0;
   }
 
-  const audio = new Audio(track.filePath);
+  const audio = new Audio(resolveAudioUrl(track));
   activeAudio = audio;
   if (onEnded) audio.addEventListener('ended', onEnded, { once: true });
   audio.play().catch(() => {});
